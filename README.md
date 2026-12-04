@@ -338,12 +338,16 @@ En mis repositorios intento cuidar también el proceso:
 
 ## Estadísticas de GitHub
 
-[![Seguidores en GitHub](https://img.shields.io/github/followers/Manuelklk03?style=flat-square&logo=github&label=Seguidores&color=00855D)](https://github.com/Manuelklk03?tab=followers)
-[![Estrellas recibidas en GitHub](https://img.shields.io/github/stars/Manuelklk03?style=flat-square&logo=github&label=Estrellas&color=34495E)](https://github.com/Manuelklk03?tab=repositories)
+![Pull requests fusionadas por proyecto en noviembre de 2026](./assets/actividad-github-2026-11.svg)
 
-[![Gráfica de contribuciones recientes de Manuelklk03](https://github-readme-activity-graph.vercel.app/graph?username=Manuelklk03&theme=github-compact&hide_border=true&custom_title=Contribuciones%20recientes)](https://github.com/Manuelklk03#contribution-activity)
+| Proyecto | PR fusionadas en noviembre de 2026 |
+| --- | ---: |
+| [ValveDex](https://github.com/Manuelklk03/ValveDex/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-11-30) | 94 |
+| [Digital-Fit-2.0](https://github.com/Manuelklk03/Digital-Fit-2.0/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-11-30) | 72 |
+| [PulseWatch](https://github.com/Manuelklk03/PulseWatch/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-11-30) | 23 |
+| [PartePro](https://github.com/Manuelklk03/PartePro/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-11-30) | 3 |
 
-[Ver actividad y calendario de contribuciones en GitHub](https://github.com/Manuelklk03#contribution-activity)
+[Ver el calendario de contribuciones y la actividad actual en GitHub](https://github.com/Manuelklk03#contribution-activity)
 
 ## Contacto
 
