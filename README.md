@@ -1,6 +1,6 @@
 <h1><a href="#sobre-mí"><img src="./assets/cabecera-perfil-v2.svg" alt="Manuel Casinos Pérez · Ir a Sobre mí" width="680" height="146" /></a></h1>
 
-**Desarrollador web full stack junior · Valencia**
+**Desarrollador web full stack · Valencia**
 
 Soy Manuel, titulado en DAW. Me gusta construir aplicaciones que se puedan explorar, desde una enciclopedia de videojuegos hasta un panel para monitorizar APIs. En mis repos puedes ver cómo llevo esas ideas de la interfaz al backend y qué estoy desarrollando ahora.
 
