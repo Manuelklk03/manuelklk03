@@ -338,14 +338,24 @@ En mis repositorios intento cuidar también el proceso:
 
 ## Estadísticas de GitHub
 
-![Pull requests fusionadas por proyecto en noviembre de 2026](./assets/actividad-github-2026-11.svg)
+**303 PR fusionadas** en **4 proyectos** entre septiembre y noviembre de 2026. **192** se fusionaron en noviembre.
 
-| Proyecto | PR fusionadas en noviembre de 2026 |
-| --- | ---: |
-| [ValveDex](https://github.com/Manuelklk03/ValveDex/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-11-30) | 94 |
-| [Digital-Fit-2.0](https://github.com/Manuelklk03/Digital-Fit-2.0/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-11-30) | 72 |
-| [PulseWatch](https://github.com/Manuelklk03/PulseWatch/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-11-30) | 23 |
-| [PartePro](https://github.com/Manuelklk03/PartePro/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-11-30) | 3 |
+![Evolución mensual de pull requests fusionadas](./assets/github-actividad-mensual.svg)
+
+![Pull requests fusionadas por proyecto durante los tres meses](./assets/github-actividad-proyectos.svg)
+
+<details>
+<summary>Ver cifras por mes y proyecto</summary>
+
+| Proyecto | Sep | Oct | Nov | Total |
+| --- | ---: | ---: | ---: | ---: |
+| [ValveDex](https://github.com/Manuelklk03/ValveDex/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-09-01..2026-11-30) | 0 | 89 | 94 | 183 |
+| [Digital-Fit-2.0](https://github.com/Manuelklk03/Digital-Fit-2.0/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-09-01..2026-11-30) | 0 | 22 | 72 | 94 |
+| [PulseWatch](https://github.com/Manuelklk03/PulseWatch/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-09-01..2026-11-30) | 0 | 0 | 23 | 23 |
+| [PartePro](https://github.com/Manuelklk03/PartePro/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-09-01..2026-11-30) | 0 | 0 | 3 | 3 |
+| **Total** | 0 | 111 | 192 | **303** |
+
+</details>
 
 [Ver el calendario de contribuciones y la actividad actual en GitHub](https://github.com/Manuelklk03#contribution-activity)
 
