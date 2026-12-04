@@ -336,6 +336,15 @@ En mis repositorios intento cuidar también el proceso:
 - **Tests:** estoy incorporando pruebas para detectar errores y evitar regresiones.
 - **DevOps y calidad:** Docker, GitHub Actions y SonarQube Cloud para automatizar comprobaciones y revisar el código.
 
+## Estadísticas de GitHub
+
+[![Seguidores en GitHub](https://img.shields.io/github/followers/Manuelklk03?style=flat-square&logo=github&label=Seguidores&color=00855D)](https://github.com/Manuelklk03?tab=followers)
+[![Estrellas recibidas en GitHub](https://img.shields.io/github/stars/Manuelklk03?style=flat-square&logo=github&label=Estrellas&color=34495E)](https://github.com/Manuelklk03?tab=repositories)
+
+[![Gráfica de contribuciones recientes de Manuelklk03](https://github-readme-activity-graph.vercel.app/graph?username=Manuelklk03&theme=github-compact&hide_border=true&custom_title=Contribuciones%20recientes)](https://github.com/Manuelklk03#contribution-activity)
+
+[Ver actividad y calendario de contribuciones en GitHub](https://github.com/Manuelklk03#contribution-activity)
+
 ## Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-casinos-perez/)
