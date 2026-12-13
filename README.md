@@ -2,15 +2,28 @@
 
 **Desarrollador web full stack · Valencia**
 
-Soy Manuel, titulado en DAW y SMR, y estoy terminando un bootcamp full stack. Busco mi primera oportunidad como desarrollador junior en Valencia o en remoto. Me gusta construir aplicaciones que se puedan explorar —desde una enciclopedia interactiva de videojuegos hasta una app de entrenamiento con mapa— y cuidar tanto la interfaz como la arquitectura, los datos y el despliegue que hay detrás.
+Soy Manuel, titulado en DAW y SMR, y estoy terminando un bootcamp full stack. Busco mi primera oportunidad como desarrollador junior en Valencia o en remoto.
+
+Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde una enciclopedia interactiva de videojuegos hasta una app de entrenamiento con mapa o una web para un cliente real. Cuido la interfaz, pero también la arquitectura, los datos, la seguridad, los tests y el despliegue que hay detrás.
+
+| Base | Lo que estoy construyendo | Objetivo |
+| --- | --- | --- |
+| DAW · SMR · bootcamp full stack | Productos con identidad propia, documentación y estado honesto | Primera oportunidad junior en Valencia o en remoto |
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
-
-[![DAW y SMR](https://img.shields.io/badge/DAW_y_SMR-00855D?style=flat-square&logo=googlescholar&logoColor=white)](#sobre-mí) [![Bootcamp full stack](https://img.shields.io/badge/Bootcamp_full_stack-34495E?style=flat-square&logo=codeforces&logoColor=white)](#sobre-mí) [![Valencia y remoto](https://img.shields.io/badge/Valencia_y_remoto-34495E?style=flat-square&logo=googlemaps&logoColor=white)](#contacto) [![Primera oportunidad junior](https://img.shields.io/badge/Primera_oportunidad_junior-00855D?style=flat-square&logo=github&logoColor=white)](#contacto)
 
 [![Proyectos destacados: ValveDex, PulseWatch, PartePro, Digital Fit y Portfolio personal. Ver proyectos.](./assets/proyectos-animados.svg)](#proyectos)
 
 ## Proyectos
+
+| Proyecto | Estado | Qué demuestra |
+| --- | --- | --- |
+| [ValveDex](#ficha-valvedex) | v1.0 en curso | Next.js, TypeScript, 3D e identidad visual por universo y juego |
+| [PulseWatch](#ficha-pulsewatch) | Diseño y fase inicial | API, worker, incidencias y seguridad frente a SSRF |
+| [PartePro](#ficha-partepro) | Base frontend y validación | Vue 3, flujo de avisos y producto para técnicos a domicilio |
+| [Digital Fit](#ficha-digital-fit) | Beta 2.0 en cierre | Angular, Spring Boot, PostgreSQL, mapas y despliegue |
+| [Portfolio personal](https://manuelcasinos.es/) | Publicado | Astro, React, Three.js, terminal interactiva y CV |
+
 
 ### λ [ValveDex](https://github.com/Manuelklk03/ValveDex) · El universo de Valve
 
@@ -204,6 +217,10 @@ Mantener perfil, CV y fichas al día con el estado real de cada proyecto y mejor
 
 Me formé en **Desarrollo de Aplicaciones Web** y **Sistemas Microinformáticos y Redes**, y estoy terminando un bootcamp full stack. Busco mi primer puesto como desarrollador junior. Me interesa tanto lo que la persona ve y usa como lo que hay detrás para que funcione: APIs, datos, seguridad, tests, despliegue y documentación.
 
+- **Base técnica:** Java, Spring Boot y Angular como stack principal, ampliando React, Next.js, Vue, Node y Python con proyectos reales.
+- **Mirada de producto:** antes de añadir funciones, intento cerrar un recorrido útil, enseñable y probado por personas reales.
+- **Forma de trabajar:** ramas, pull requests, documentación, CI y estados claros para no vender humo en un README.
+
 <details>
 <summary><strong>Mi formación y mi primer proyecto full stack</strong></summary>
 
@@ -383,3 +400,5 @@ En mis repositorios intento cuidar también el proceso:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-casinos-perez/)
 [![Gmail: manuelcp420@gmail.com](https://img.shields.io/badge/Gmail-manuelcp420%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manuelcp420@gmail.com)
 [![Portfolio y CV](https://img.shields.io/badge/Portfolio_y_CV-00855D?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/)
+
+Si encaja un perfil junior con base full stack, proyectos documentados y ganas de aprender en equipo, escríbeme por LinkedIn o correo.
