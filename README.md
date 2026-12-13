@@ -2,9 +2,11 @@
 
 **Desarrollador web full stack · Valencia**
 
-Soy Manuel, titulado en DAW. Me gusta construir aplicaciones que se puedan explorar, desde una enciclopedia de videojuegos hasta un panel para monitorizar APIs. En mis repos puedes ver cómo llevo esas ideas de la interfaz al backend y qué estoy desarrollando ahora.
+Soy Manuel, titulado en DAW y SMR, y estoy terminando un bootcamp full stack. Busco mi primera oportunidad como desarrollador junior en Valencia o en remoto. Me gusta construir aplicaciones que se puedan explorar —desde una enciclopedia interactiva de videojuegos hasta una app de entrenamiento con mapa— y cuidar tanto la interfaz como la arquitectura, los datos y el despliegue que hay detrás.
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
+
+[![DAW y SMR](https://img.shields.io/badge/DAW_y_SMR-00855D?style=flat-square&logo=googlescholar&logoColor=white)](#sobre-mí) [![Bootcamp full stack](https://img.shields.io/badge/Bootcamp_full_stack-34495E?style=flat-square&logo=codeforces&logoColor=white)](#sobre-mí) [![Valencia y remoto](https://img.shields.io/badge/Valencia_y_remoto-34495E?style=flat-square&logo=googlemaps&logoColor=white)](#contacto) [![Primera oportunidad junior](https://img.shields.io/badge/Primera_oportunidad_junior-00855D?style=flat-square&logo=github&logoColor=white)](#contacto)
 
 [![Proyectos destacados: ValveDex, PulseWatch, PartePro, Digital Fit y Portfolio personal. Ver proyectos.](./assets/proyectos-animados.svg)](#proyectos)
 
@@ -12,11 +14,11 @@ Soy Manuel, titulado en DAW. Me gusta construir aplicaciones que se puedan explo
 
 ### λ [ValveDex](https://github.com/Manuelklk03/ValveDex) · El universo de Valve
 
-Explora los juegos de Valve a través de fichas y escenas interactivas. La primera parte se centra en Half-Life, Opposing Force y Blue Shift.
+Enciclopedia interactiva de los universos de Valve: intro y recorrido 3D, mapa, hubs de saga, dossieres de juego y fichas internas para explorar personajes, enemigos, armas, lugares y lore. La v1.0 reunirá las cinco sagas con un umbral común de detalle, y cada universo y juego tendrá identidad, paleta, materiales y detalles propios.
 
 [![Fan art animado de Gordon Freeman en Black Mesa para ValveDex](./assets/valvedex-gordon.gif)](https://github.com/Manuelklk03/ValveDex)
 
-[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/ValveDex)
+[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/ValveDex) [![v1.0 en curso](https://img.shields.io/badge/v1.0_en_curso-E98E51?style=for-the-badge&logo=steam&logoColor=white)](https://github.com/Manuelklk03/ValveDex) [![Cinco sagas](https://img.shields.io/badge/Cinco_sagas-34495E?style=for-the-badge)](https://github.com/Manuelklk03/ValveDex) [![Identidad por universo](https://img.shields.io/badge/Identidad_por_universo-34495E?style=for-the-badge)](https://github.com/Manuelklk03/ValveDex)
 
 **Stack:** [React](https://react.dev) · [Next.js](https://nextjs.org/docs) · [TypeScript](https://www.typescriptlang.org/docs/) · [Tailwind CSS](https://tailwindcss.com/docs) · [Three.js](https://threejs.org/docs/) · [GSAP](https://gsap.com/docs/v3/)
 
@@ -36,13 +38,13 @@ Explora los juegos de Valve a través de fichas y escenas interactivas. La prime
 [![Último commit de ValveDex](https://img.shields.io/github/last-commit/Manuelklk03/ValveDex?style=flat-square&label=%C3%9Altimo%20commit&color=E98E51)](https://github.com/Manuelklk03/ValveDex/commits/) [![PR abiertas de ValveDex](https://img.shields.io/github/issues-pr/Manuelklk03/ValveDex?style=flat-square&label=PR%20abiertas&color=E98E51)](https://github.com/Manuelklk03/ValveDex/pulls) [![Última versión de ValveDex](https://img.shields.io/github/v/release/Manuelklk03/ValveDex?style=flat-square&label=%C3%9Altima%20versi%C3%B3n&color=E98E51)](https://github.com/Manuelklk03/ValveDex/releases)
 
 **Estado del proyecto**  
-En desarrollo por entregas. El repositorio publica versiones y documenta el alcance de cada una.
+En desarrollo hacia la v1.0 pública. Las sagas, el rumbo general, la intro 3D, el scroll con elementos 3D y el mapa ya están construidos; el trabajo actual está en el detalle interior de cada universo y juego.
 
 **Cómo está construido**  
-Next.js sirve la navegación y las páginas. Los hubs de saga y los dossieres de cada juego se organizan por funcionalidad; las fichas separan datos, tipos y selectores de la interfaz. Las variables CSS cambian la identidad visual al pasar de una saga a otra.
+Next.js sirve la navegación y las páginas. Los hubs de saga y los dossieres de cada juego se organizan por funcionalidad; las fichas separan datos, tipos y selectores de la interfaz. El sistema visual combina temas por saga con fondos, materiales, iconografía, objetos y microinteracciones propias de cada juego, para que no sea solo un cambio de color. Half-Life es hoy la parte más pulida y sirve como referencia de detalle.
 
 **En qué me centro**  
-Ampliar las fichas de Half-Life y sus expansiones. El estado y la hoja de ruta recogen qué universos, fichas y escenas están cubiertos.
+Completar interiores de universo, dossieres, entradas a apartados, listas y fichas internas con datos verificados y referencias de fan. La prioridad inmediata son los juegos; Valve y Steam quedan como trabajo posterior.
 
 [Arquitectura y decisiones](https://github.com/Manuelklk03/ValveDex/blob/main/docs/architecture.md) · [![Estado actual](https://img.shields.io/badge/Estado_actual-34495E?style=flat-square)](https://github.com/Manuelklk03/ValveDex/blob/main/docs/STATUS.md) [![Hoja de ruta](https://img.shields.io/badge/Hoja_de_ruta-34495E?style=flat-square)](https://github.com/Manuelklk03/ValveDex/blob/main/docs/roadmap.md) [![Ver cambios](https://img.shields.io/badge/Ver_cambios-34495E?style=flat-square)](https://github.com/Manuelklk03/ValveDex/pulls)
 
@@ -50,9 +52,9 @@ Ampliar las fichas de Half-Life y sus expansiones. El estado y la hoja de ruta r
 
 ### 📡 [PulseWatch](https://github.com/Manuelklk03/PulseWatch) · Monitorización de webs y APIs
 
-Proyecto para comprobar si una web o API responde, consultar su historial de disponibilidad y tiempos de respuesta, y detectar incidencias cuando un servicio deja de funcionar.
+Plataforma en diseño y fase inicial para comprobar si una web o API responde, consultar su historial de disponibilidad y tiempos de respuesta, y abrir incidencias cuando un servicio deja de funcionar. Todavía no tiene demo pública: el repositorio documenta producto, arquitectura y seguridad antes de cerrar el primer flujo completo.
 
-[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/PulseWatch)
+[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/PulseWatch) [![En diseño](https://img.shields.io/badge/En_dise%C3%B1o-64C8EF?style=for-the-badge)](https://github.com/Manuelklk03/PulseWatch) [![Sin demo pública](https://img.shields.io/badge/Sin_demo_p%C3%BAblica-34495E?style=for-the-badge)](https://github.com/Manuelklk03/PulseWatch) [![Observabilidad](https://img.shields.io/badge/Observabilidad-34495E?style=for-the-badge)](https://github.com/Manuelklk03/PulseWatch)
 
 **Stack:** [React](https://react.dev) · [TypeScript](https://www.typescriptlang.org/docs/) · [Vite](https://vite.dev/guide/) · [Python](https://docs.python.org/3/) · [FastAPI](https://fastapi.tiangolo.com) · [PostgreSQL](https://www.postgresql.org/docs/) · [Docker](https://docs.docker.com)
 
@@ -73,13 +75,13 @@ Proyecto para comprobar si una web o API responde, consultar su historial de dis
 [![Último commit de PulseWatch](https://img.shields.io/github/last-commit/Manuelklk03/PulseWatch?style=flat-square&label=%C3%9Altimo%20commit&color=64C8EF)](https://github.com/Manuelklk03/PulseWatch/commits/) [![PR abiertas de PulseWatch](https://img.shields.io/github/issues-pr/Manuelklk03/PulseWatch?style=flat-square&label=PR%20abiertas&color=64C8EF)](https://github.com/Manuelklk03/PulseWatch/pulls)
 
 **Estado del proyecto**  
-En diseño. La documentación define la primera versión y la base técnica está en preparación.
+En diseño y fase inicial. La documentación define la primera versión, la arquitectura y las reglas de seguridad; la aplicación completa y la demo pública todavía están pendientes.
 
 **Cómo está construido**  
-React y Vite presentan los monitores. FastAPI recibe las peticiones y un worker separado ejecutará las comprobaciones programadas. PostgreSQL guardará monitores, resultados e incidencias; el plan usa SQLAlchemy y Alembic.
+React y Vite presentarán los monitores. FastAPI recibirá las peticiones y un worker separado ejecutará las comprobaciones programadas. PostgreSQL guardará monitores, resultados e incidencias, con SQLAlchemy y Alembic en el plan. El diseño contempla timeouts, reintentos, fallos consecutivos, deduplicación de incidencias, aislamiento por usuario y protección frente a SSRF.
 
 **En qué me centro**  
-Completar el primer flujo: registrar un monitor HTTP, ejecutar la comprobación y consultar la respuesta desde la interfaz.
+Cerrar el primer flujo verificable: registrar un monitor HTTP, ejecutar la comprobación, guardar el resultado y consultar disponibilidad, tiempos e incidencia desde la interfaz.
 
 [![Arquitectura](https://img.shields.io/badge/Arquitectura-34495E?style=flat-square)](https://github.com/Manuelklk03/PulseWatch/blob/main/docs/architecture.md) [![Hoja de ruta](https://img.shields.io/badge/Hoja_de_ruta-34495E?style=flat-square)](https://github.com/Manuelklk03/PulseWatch/blob/main/docs/roadmap.md) [![Ver cambios](https://img.shields.io/badge/Ver_cambios-34495E?style=flat-square)](https://github.com/Manuelklk03/PulseWatch/pulls)
 
@@ -87,9 +89,9 @@ Completar el primer flujo: registrar un monitor HTTP, ejecutar la comprobación 
 
 ### 🧰 [PartePro](https://github.com/Manuelklk03/PartePro) · Gestión de avisos e intervenciones
 
-Herramienta en diseño para equipos de técnicos a domicilio. El flujo previsto reúne el aviso del cliente, la asignación de la visita, el registro del trabajo y la entrega del parte.
+Herramienta en definición para pequeños equipos de técnicos a domicilio. Ya existe una base frontend con Vue 3 y TypeScript; el flujo previsto reúne el aviso del cliente, la asignación de la visita, el registro del trabajo y la entrega del parte. Backend, demo y validación con usuarios siguen pendientes.
 
-[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/PartePro)
+[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/PartePro) [![Base frontend](https://img.shields.io/badge/Base_frontend-B59EF5?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://github.com/Manuelklk03/PartePro) [![Validación pendiente](https://img.shields.io/badge/Validaci%C3%B3n_pendiente-34495E?style=for-the-badge)](https://github.com/Manuelklk03/PartePro) [![Sin demo pública](https://img.shields.io/badge/Sin_demo_p%C3%BAblica-34495E?style=for-the-badge)](https://github.com/Manuelklk03/PartePro)
 
 **Stack previsto:** [Vue 3](https://vuejs.org/guide/introduction.html) · [TypeScript](https://www.typescriptlang.org/docs/) · [Vite](https://vite.dev/guide/) · [Java](https://dev.java/learn/) · [Spring Boot](https://docs.spring.io/spring-boot/) · [PostgreSQL](https://www.postgresql.org/docs/) · [Docker](https://docs.docker.com)
 
@@ -110,23 +112,23 @@ Herramienta en diseño para equipos de técnicos a domicilio. El flujo previsto 
 [![Último commit de PartePro](https://img.shields.io/github/last-commit/Manuelklk03/PartePro?style=flat-square&label=%C3%9Altimo%20commit&color=B59EF5)](https://github.com/Manuelklk03/PartePro/commits/) [![PR abiertas de PartePro](https://img.shields.io/github/issues-pr/Manuelklk03/PartePro?style=flat-square&label=PR%20abiertas&color=B59EF5)](https://github.com/Manuelklk03/PartePro/pulls)
 
 **Estado del proyecto**  
-En documentación inicial. El repositorio recoge requisitos, arquitectura propuesta y fases.
+Base frontend y documentación de producto. El repositorio recoge requisitos, arquitectura propuesta y fases; todavía no existe backend completo ni demo pública.
 
 **Cómo está construido**  
-La interfaz prevista usa Vue 3, TypeScript, Router y Pinia. Spring Boot separa identidad, clientes y avisos por módulos; JPA y Flyway gestionarán PostgreSQL y sus migraciones.
+La base de interfaz usa Vue 3, TypeScript, Router y Pinia. El backend previsto con Spring Boot separará identidad, clientes y avisos por módulos; JPA y Flyway gestionarán PostgreSQL y sus migraciones. El diseño contempla trabajo móvil, notas y fotos, presupuestos versionados, PDF y sincronización en fases posteriores.
 
 **En qué me centro**  
-Definir el recorrido del primer aviso: crear el cliente, asignar una visita, registrar la intervención y emitir el parte.
+Validar el problema con negocios reales y cerrar el recorrido del primer aviso: crear el cliente, asignar una visita, registrar la intervención y emitir el parte.
 
 [![Estado actual](https://img.shields.io/badge/Estado_actual-34495E?style=flat-square)](https://github.com/Manuelklk03/PartePro/blob/main/docs/STATUS.md) [![Arquitectura propuesta](https://img.shields.io/badge/Arquitectura_propuesta-34495E?style=flat-square)](https://github.com/Manuelklk03/PartePro/blob/main/docs/arquitectura.md) [![Ver cambios](https://img.shields.io/badge/Ver_cambios-34495E?style=flat-square)](https://github.com/Manuelklk03/PartePro/pulls)
 
 </details>
 
-### 🏋️ [Digital Fit](https://github.com/Manuelklk03/Digital-Fit-Proyecto) · Entrenamiento y progreso
+### 🏋️ [Digital Fit](https://github.com/Manuelklk03/Digital-Fit-2.0) · Entrenamiento y progreso
 
-Aplicación para organizar entrenamientos, encontrar sitios donde entrenar en un mapa y seguir el progreso. Nació como mi proyecto final de DAW y ahora estoy preparando su versión 2.0.
+Aplicación full stack para explorar sitios donde entrenar, guardarlos, organizar entrenamientos y seguir la constancia. Nació como mi proyecto final de DAW, está desplegada y ahora la estoy renovando como beta 2.0 con una dirección visual estoica: piedra, tinta, líneas de registro y verde apagado.
 
-[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/Digital-Fit-Proyecto)
+[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Beta 2.0 en renovación](https://img.shields.io/badge/Beta_2.0_en_renovaci%C3%B3n-A9DE81?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Full stack](https://img.shields.io/badge/Full_stack-34495E?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Proyecto final DAW](https://img.shields.io/badge/Proyecto_final_DAW-34495E?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0)
 
 **Stack:** [Angular](https://angular.dev) · [TypeScript](https://www.typescriptlang.org/docs/) · [Leaflet](https://leafletjs.com/reference.html) · [Java](https://dev.java/learn/) · [Spring Boot](https://docs.spring.io/spring-boot/) · [PostgreSQL](https://www.postgresql.org/docs/) · [Docker](https://docs.docker.com) · [Maven](https://maven.apache.org/guides/)
 
@@ -145,24 +147,24 @@ Aplicación para organizar entrenamientos, encontrar sitios donde entrenar en un
 <details>
 <summary><strong>Arquitectura y estado</strong> · Digital Fit</summary>
 
-[![Último commit de Digital Fit](https://img.shields.io/github/last-commit/Manuelklk03/Digital-Fit-Proyecto?style=flat-square&label=%C3%9Altimo%20commit&color=A9DE81)](https://github.com/Manuelklk03/Digital-Fit-Proyecto/commits/) [![PR abiertas de Digital Fit](https://img.shields.io/github/issues-pr/Manuelklk03/Digital-Fit-Proyecto?style=flat-square&label=PR%20abiertas&color=A9DE81)](https://github.com/Manuelklk03/Digital-Fit-Proyecto/pulls)
+[![Último commit de Digital Fit](https://img.shields.io/github/last-commit/Manuelklk03/Digital-Fit-2.0?style=flat-square&label=%C3%9Altimo%20commit&color=A9DE81)](https://github.com/Manuelklk03/Digital-Fit-2.0/commits/) [![PR abiertas de Digital Fit](https://img.shields.io/github/issues-pr/Manuelklk03/Digital-Fit-2.0?style=flat-square&label=PR%20abiertas&color=A9DE81)](https://github.com/Manuelklk03/Digital-Fit-2.0/pulls)
 
 **Estado del proyecto**  
-Proyecto final de DAW en renovación hacia la versión 2.0.
+Proyecto final de DAW desplegado y en renovación hacia una beta 2.0 enseñable y probable por usuarios reales.
 
 **Cómo está construido**  
-Angular presenta entrenamientos y progreso, y Leaflet resuelve la experiencia de mapa. Spring Boot aporta la API y PostgreSQL es la base de datos del proyecto.
+Angular presenta Explorar, Mis sitios, entrenamientos y progreso; Leaflet resuelve la experiencia de mapa. Spring Boot aporta la API REST y PostgreSQL guarda los datos. El proyecto usa Docker, GitHub Actions y SonarQube Cloud, y el despliegue separa frontend, backend y base de datos.
 
 **En qué me centro**  
-Renovar la aplicación partiendo de esa base. El historial y las pull requests muestran el avance concreto de la revisión.
+Cerrar primero Explorar → Mis sitios con prototipo navegable y revisión visual, mientras se rehacen backend y mapa sin empezar de cero. Comunidad y avisos solo entrarán cuando reporte, moderación y retirada estén operativos.
 
-[![Ver cambios](https://img.shields.io/badge/Ver_cambios-34495E?style=flat-square)](https://github.com/Manuelklk03/Digital-Fit-Proyecto/pulls)
+[![Ver cambios](https://img.shields.io/badge/Ver_cambios-34495E?style=flat-square)](https://github.com/Manuelklk03/Digital-Fit-2.0/pulls)
 
 </details>
 
 ### ⌨️ [Portfolio personal](https://github.com/Manuelklk03/PortFolio-Personal) · Experiencia Matrix
 
-Una web para conocer mi perfil, consultar mis proyectos y acceder a mi CV. La navegación incluye una terminal interactiva y una intro de Morfeo en arte ASCII.
+Web publicada para conocer mi perfil, consultar mis proyectos y acceder a mi CV. La experiencia Matrix incluye terminal interactiva, intro de Morfeo en arte ASCII, fichas de proyecto y formas directas de contacto.
 
 [![Animación de Morfeo en ASCII con lluvia de código Matrix para mi portfolio](./assets/portfolio-matrix-ascii.gif)](https://manuelcasinos.es/)
 
@@ -177,7 +179,7 @@ Una web para conocer mi perfil, consultar mis proyectos y acceder a mi CV. La na
 </p>
 
 [![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/PortFolio-Personal)
-[![Visitar portfolio](https://img.shields.io/badge/Visitar_portfolio-00C853?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/)
+[![Visitar portfolio](https://img.shields.io/badge/Visitar_portfolio-00C853?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/) [![Web publicada](https://img.shields.io/badge/Web_publicada-34495E?style=for-the-badge)](https://manuelcasinos.es/) [![Terminal interactiva](https://img.shields.io/badge/Terminal_interactiva-34495E?style=for-the-badge&logo=gnubash&logoColor=white)](https://manuelcasinos.es/)
 
 <a name="ficha-portfolio"></a>
 <details>
@@ -186,13 +188,13 @@ Una web para conocer mi perfil, consultar mis proyectos y acceder a mi CV. La na
 [![Último commit de Portfolio personal](https://img.shields.io/github/last-commit/Manuelklk03/PortFolio-Personal?style=flat-square&label=%C3%9Altimo%20commit&color=71E9BE)](https://github.com/Manuelklk03/PortFolio-Personal/commits/) [![PR abiertas de Portfolio personal](https://img.shields.io/github/issues-pr/Manuelklk03/PortFolio-Personal?style=flat-square&label=PR%20abiertas&color=71E9BE)](https://github.com/Manuelklk03/PortFolio-Personal/pulls) [![Última versión de Portfolio personal](https://img.shields.io/github/v/release/Manuelklk03/PortFolio-Personal?style=flat-square&label=%C3%9Altima%20versi%C3%B3n&color=71E9BE)](https://github.com/Manuelklk03/PortFolio-Personal/releases)
 
 **Estado del proyecto**  
-Web publicada. La documentación registra versiones, decisiones y próximos pasos.
+Web publicada y en mejora continua. La documentación registra versiones, decisiones, estado y próximos pasos.
 
 **Cómo está construido**  
-Astro genera las páginas estáticas. React y TypeScript añaden las interacciones y Three.js se usa en la escena ASCII. Las fichas de proyecto tienen sus propias páginas.
+Astro genera las páginas estáticas. React y TypeScript añaden las interacciones, Tailwind ordena la identidad Matrix y Three.js se usa en la escena ASCII. Las fichas de proyecto tienen sus propias páginas, capturas y enlaces cuando hay demo o repositorio público.
 
 **En qué me centro**  
-Mantener el perfil y las fichas al día y mejorar cómo se navegan.
+Mantener perfil, CV y fichas al día con el estado real de cada proyecto y mejorar navegación, rendimiento y accesibilidad sin perder la identidad Matrix.
 
 [![Estado actual](https://img.shields.io/badge/Estado_actual-34495E?style=flat-square)](https://github.com/Manuelklk03/PortFolio-Personal/blob/main/docs/ESTADO.md) [![Decisiones técnicas](https://img.shields.io/badge/Decisiones_t%C3%A9cnicas-34495E?style=flat-square)](https://github.com/Manuelklk03/PortFolio-Personal/blob/main/docs/DECISIONES.md) [![Ver cambios](https://img.shields.io/badge/Ver_cambios-34495E?style=flat-square)](https://github.com/Manuelklk03/PortFolio-Personal/pulls)
 
@@ -200,21 +202,21 @@ Mantener el perfil y las fichas al día y mejorar cómo se navegan.
 
 ## Sobre mí
 
-Me formé en **Desarrollo de Aplicaciones Web** y busco mi primer puesto como desarrollador. Me interesa tanto lo que la persona ve y usa como lo que hay detrás para que funcione.
+Me formé en **Desarrollo de Aplicaciones Web** y **Sistemas Microinformáticos y Redes**, y estoy terminando un bootcamp full stack. Busco mi primer puesto como desarrollador junior. Me interesa tanto lo que la persona ve y usa como lo que hay detrás para que funcione: APIs, datos, seguridad, tests, despliegue y documentación.
 
 <details>
 <summary><strong>Mi formación y mi primer proyecto full stack</strong></summary>
 
-Digital Fit nació como mi proyecto final de DAW. Lo usé para conectar Angular con una API en Spring Boot y PostgreSQL, e incorporar mapas con Leaflet. Ahora me sirve de base para trabajar en la versión 2.0.
+Digital Fit nació como mi proyecto final de DAW. Lo usé para conectar Angular con una API en Spring Boot y PostgreSQL, e incorporar mapas con Leaflet. Ahora es la base de una beta 2.0 con rediseño estoico, flujo Explorar → Mis sitios y revisión de backend y mapa.
 
-[Ver el código de Digital Fit](https://github.com/Manuelklk03/Digital-Fit-Proyecto) · [Ver mi stack](#tecnologías)
+[Ver el código de Digital Fit](https://github.com/Manuelklk03/Digital-Fit-2.0) · [Ver mi stack](#tecnologías)
 
 </details>
 
 <details>
 <summary><strong>Una web publicada para un cliente real</strong></summary>
 
-Cerrajería NOA es una web que presenta los servicios y trabajos del negocio en tres idiomas, con acceso directo al contacto.
+Cerrajería NOA es una web publicada para un cliente real. Presenta servicios y trabajos del negocio en tres idiomas, con acceso directo al contacto y una estructura pensada para que una persona que necesita un cerrajero encuentre rápido qué se ofrece y cómo llamar o escribir.
 
 [Ver la web de Cerrajería NOA](https://cerrajerianoa.es/es)
 
@@ -223,7 +225,7 @@ Cerrajería NOA es una web que presenta los servicios y trabajos del negocio en 
 <details>
 <summary><strong>Qué estoy aprendiendo y cómo trabajo</strong></summary>
 
-En ValveDex practico interfaces con React, Next.js y TypeScript. En PulseWatch estoy trabajando el otro lado del problema, con decisiones de API, datos y comprobaciones en segundo plano. Documento el alcance, separo los cambios en ramas y reviso las pull requests antes de integrarlas.
+En ValveDex profundizo en React, Next.js, TypeScript, Three.js e identidad visual por universo. En Digital Fit trabajo el full stack con Angular, Java, Spring Boot, PostgreSQL y mapas. En PulseWatch diseño API, datos, seguridad y comprobaciones en segundo plano. Uso VS Code, Codex y Claude Code como apoyo, pero documento el alcance, separo los cambios en ramas y reviso las pull requests antes de integrarlas.
 
 [Ver actividad de los proyectos](#qué-estoy-haciendo-ahora) · [Cómo trabajo](#cómo-trabajo) · [Contactar](#contacto)
 
@@ -234,11 +236,11 @@ En ValveDex practico interfaces con React, Next.js y TypeScript. En PulseWatch e
 Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias consultan la actividad de GitHub. Abre la ficha técnica de un proyecto para encontrar el estado documentado, su arquitectura y el trabajo en curso.
 
 <details>
-<summary><strong>ValveDex</strong> · Ampliar el universo Half-Life</summary>
+<summary><strong>ValveDex</strong> · Detalle interior de las cinco sagas para la v1.0</summary>
 
 [Ir a arquitectura y estado](#ficha-valvedex)
 
-**En qué estoy trabajando.** Ampliar las fichas de Half-Life, Opposing Force y Blue Shift con personajes, enemigos y mapas.
+**En qué estoy trabajando.** Llevar las cinco sagas a un umbral común de detalle: interiores de universo, dossieres de juego, apartados, listas y fichas con identidad propia. Half-Life marca el nivel de referencia.
 
 **Dónde seguirlo.** El estado del repositorio recoge el punto de partida y el roadmap ordena las siguientes incorporaciones.
 
@@ -262,11 +264,11 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 </details>
 
 <details>
-<summary><strong>PartePro</strong> · Definir el flujo de trabajo de los técnicos</summary>
+<summary><strong>PartePro</strong> · Validar y definir el flujo de los técnicos</summary>
 
 [Ir a arquitectura y estado](#ficha-partepro)
 
-**En qué estoy trabajando.** Definir el flujo completo de un aviso, desde asignar la visita hasta registrar el trabajo y entregar el parte al cliente. El repositorio recoge el alcance y los siguientes pasos.
+**En qué estoy trabajando.** Partiendo de la base frontend, validar el problema y definir el flujo completo de un aviso, desde asignar la visita hasta registrar el trabajo y entregar el parte al cliente.
 
 [![Último commit de PartePro](https://img.shields.io/github/last-commit/Manuelklk03/PartePro?style=flat-square&logo=github&label=%C3%9Altimo%20commit&color=00855D)](https://github.com/Manuelklk03/PartePro/commits/) [![Pull requests abiertas de PartePro](https://img.shields.io/github/issues-pr/Manuelklk03/PartePro?style=flat-square&label=PR%20abiertas&color=34495E)](https://github.com/Manuelklk03/PartePro/pulls)
 
@@ -275,15 +277,15 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 </details>
 
 <details>
-<summary><strong>Digital Fit</strong> · Renovar el proyecto de DAW hacia la versión 2.0</summary>
+<summary><strong>Digital Fit</strong> · Beta 2.0 estoica: Explorar y Mis sitios</summary>
 
 [Ir a arquitectura y estado](#ficha-digital-fit)
 
-**En qué estoy trabajando.** Renovar mi proyecto de DAW hacia la versión 2.0. El punto de partida reúne entrenamientos, lugares donde entrenar y seguimiento del progreso.
+**En qué estoy trabajando.** Cerrar una beta enseñable con Explorar → Mis sitios primero, prototipo navegable antes de refactorizar y revisión de backend/mapa sin rehacer el proyecto desde cero.
 
-[![Último commit de Digital Fit](https://img.shields.io/github/last-commit/Manuelklk03/Digital-Fit-Proyecto?style=flat-square&logo=github&label=%C3%9Altimo%20commit&color=00855D)](https://github.com/Manuelklk03/Digital-Fit-Proyecto/commits/) [![Pull requests abiertas de Digital Fit](https://img.shields.io/github/issues-pr/Manuelklk03/Digital-Fit-Proyecto?style=flat-square&label=PR%20abiertas&color=34495E)](https://github.com/Manuelklk03/Digital-Fit-Proyecto/pulls)
+[![Último commit de Digital Fit](https://img.shields.io/github/last-commit/Manuelklk03/Digital-Fit-2.0?style=flat-square&logo=github&label=%C3%9Altimo%20commit&color=00855D)](https://github.com/Manuelklk03/Digital-Fit-2.0/commits/) [![Pull requests abiertas de Digital Fit](https://img.shields.io/github/issues-pr/Manuelklk03/Digital-Fit-2.0?style=flat-square&label=PR%20abiertas&color=34495E)](https://github.com/Manuelklk03/Digital-Fit-2.0/pulls)
 
-[Ver repositorio](https://github.com/Manuelklk03/Digital-Fit-Proyecto)
+[Ver repositorio](https://github.com/Manuelklk03/Digital-Fit-2.0)
 
 </details>
 
@@ -292,7 +294,7 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 
 [Ir a arquitectura y estado](#ficha-portfolio)
 
-**En qué estoy trabajando.** Mantener al día las fichas de proyectos y mejorar la navegación de la web publicada.
+**En qué estoy trabajando.** Mantener al día perfil, CV y fichas con el estado real de los proyectos, cuidando navegación, rendimiento y accesibilidad dentro de la experiencia Matrix.
 
 [![Último commit de Portfolio personal](https://img.shields.io/github/last-commit/Manuelklk03/PortFolio-Personal?style=flat-square&logo=github&label=%C3%9Altimo%20commit&color=00855D)](https://github.com/Manuelklk03/PortFolio-Personal/commits/) [![Pull requests abiertas de Portfolio personal](https://img.shields.io/github/issues-pr/Manuelklk03/PortFolio-Personal?style=flat-square&label=PR%20abiertas&color=34495E)](https://github.com/Manuelklk03/PortFolio-Personal/pulls)
 
@@ -309,6 +311,10 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 [![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/docs/)
 [![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://dev.mysql.com/doc/)
 
 ### En las que estoy profundizando
 
@@ -319,6 +325,12 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 [![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://docs.python.org/3/)
+[![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://vuejs.org/guide/introduction.html)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/docs)
+[![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/docs/)
+[![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)](https://gsap.com/docs/v3/)
+[![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)](https://leafletjs.com/reference.html)
 
 ### Herramientas que uso en mis proyectos
 
@@ -326,6 +338,10 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docs.docker.com)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://docs.github.com/en/actions)
 [![SonarQube Cloud](https://img.shields.io/badge/SonarQube_Cloud-126ED3?style=for-the-badge&logo=sonarqubecloud&logoColor=white)](https://docs.sonarsource.com/sonarqube-cloud/)
+[![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)](https://maven.apache.org/guides/)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev/docs/intro)
+[![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/guide/)
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/docs)
 
 ## Cómo trabajo
 
@@ -335,10 +351,13 @@ En mis repositorios intento cuidar también el proceso:
 - **Documentación:** pasos para arrancar el proyecto y decisiones importantes.
 - **Tests:** estoy incorporando pruebas para detectar errores y evitar regresiones.
 - **DevOps y calidad:** Docker, GitHub Actions y SonarQube Cloud para automatizar comprobaciones y revisar el código.
+- **Diseño con identidad:** cada proyecto tiene paleta, materiales, iconografía y microinteracciones propias; no cambio solo el color de acento.
+- **Estado honesto:** distingo entre publicado, beta, fase inicial y propuesta, para que el README no prometa funciones que todavía no existen.
+- **IA como apoyo, no piloto automático:** uso Codex y Claude Code para explorar, implementar y revisar, contrastando el resultado con documentación, tests y el estado real del repo.
 
 ## Estadísticas de GitHub
 
-**303 PR fusionadas** en **4 proyectos** entre septiembre y noviembre de 2026. **192** se fusionaron en noviembre.
+**303 PR fusionadas** en **4 proyectos** entre septiembre y noviembre de 2026. **192** se fusionaron en noviembre. Las uso como registro de constancia y evolución; el estado y la calidad de cada proyecto se pueden comprobar en sus fichas, documentación y pull requests.
 
 ![Evolución mensual de pull requests fusionadas](./assets/github-actividad-mensual.svg)
 
@@ -363,3 +382,4 @@ En mis repositorios intento cuidar también el proceso:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-casinos-perez/)
 [![Gmail: manuelcp420@gmail.com](https://img.shields.io/badge/Gmail-manuelcp420%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manuelcp420@gmail.com)
+[![Portfolio y CV](https://img.shields.io/badge/Portfolio_y_CV-00855D?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/)

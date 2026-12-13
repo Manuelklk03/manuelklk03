@@ -17,60 +17,65 @@
     <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#f7aa61"/>
     <rect x="20" y="24" width="4" height="64" rx="2" fill="#f7aa61"/>
     <text x="38" y="50" fill="#f7aa61" font-size="28" font-weight="700">ValveDex</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Enciclopedia interactiva de los juegos de Valve</text>
+    <text x="38" y="77" fill="#d7e5ea" font-size="16">Cinco sagas · identidad por universo · v1.0 en curso</text>
     <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#f7aa61"/>
     <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
+    <text x="548" y="76" fill="#f7aa61" font-size="42" font-weight="700">λ</text>
     <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#f7aa61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <g class="slide s2" style="--offset:4s">
     <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#79d7ff"/>
     <rect x="20" y="24" width="4" height="64" rx="2" fill="#79d7ff"/>
     <text x="38" y="50" fill="#79d7ff" font-size="28" font-weight="700">PulseWatch</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Monitorización de webs, APIs e incidencias</text>
+    <text x="38" y="77" fill="#d7e5ea" font-size="16">Webs y APIs · incidencias · diseño y fase inicial</text>
     <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#79d7ff"/>
     <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
+    <path d="M512 62h18l8-18 14 34 9-16h24" fill="none" stroke="#79d7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#79d7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <g class="slide s3" style="--offset:8s">
     <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#c6b3ff"/>
     <rect x="20" y="24" width="4" height="64" rx="2" fill="#c6b3ff"/>
     <text x="38" y="50" fill="#c6b3ff" font-size="28" font-weight="700">PartePro</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Avisos, visitas y partes para técnicos</text>
+    <text x="38" y="77" fill="#d7e5ea" font-size="16">Base frontend · validación con oficios pendiente</text>
     <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#c6b3ff"/>
     <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
+    <path d="M516 78c22-30 38 8 62-24" fill="none" stroke="#c6b3ff" stroke-width="3" stroke-linecap="round"/><circle cx="516" cy="78" r="5" fill="#c6b3ff"/><circle cx="578" cy="54" r="5" fill="#c6b3ff"/>
     <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#c6b3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <g class="slide s4" style="--offset:12s">
     <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#b2ec85"/>
     <rect x="20" y="24" width="4" height="64" rx="2" fill="#b2ec85"/>
     <text x="38" y="50" fill="#b2ec85" font-size="28" font-weight="700">Digital Fit</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Entrenamientos, mapas y seguimiento</text>
+    <text x="38" y="77" fill="#d7e5ea" font-size="16">Beta 2.0 estoica · Explorar y Mis sitios</text>
     <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#b2ec85"/>
     <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
+    <path d="M548 82s-24-22-24-38a24 24 0 1 1 48 0c0 16-24 38-24 38Z" fill="none" stroke="#b2ec85" stroke-width="3"/><circle cx="548" cy="44" r="8" fill="none" stroke="#b2ec85" stroke-width="3"/>
     <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#b2ec85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <g class="slide s5" style="--offset:16s">
     <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#85ffc5"/>
     <rect x="20" y="24" width="4" height="64" rx="2" fill="#85ffc5"/>
     <text x="38" y="50" fill="#85ffc5" font-size="28" font-weight="700">Portfolio personal</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Perfil, proyectos y terminal interactiva</text>
+    <text x="38" y="77" fill="#d7e5ea" font-size="16">Web publicada · Matrix · terminal y CV</text>
     <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#85ffc5"/>
+    <text x="512" y="76" fill="#85ffc5" font-family="Consolas, Menlo, monospace" font-size="30" font-weight="700">&gt;_</text>
     <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#85ffc5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>
