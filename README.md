@@ -180,6 +180,8 @@ Cerrar primero Explorar → Mis sitios con prototipo navegable y revisión visua
 
 Tienda online de muebles construida en equipo durante las últimas tres semanas del bootcamp Full Stack de The Bridge en Valencia, trabajando como una empresa real: tarjetas en Jira, ramas por tarea, pull requests pequeñas con revisión de código, checks automáticos y despliegue continuo a staging. Mi parte fue el equipo del checkout: el flujo completo de compra, desde el carrito hasta la confirmación del pedido.
 
+[![Animación de Furniro: del carrito a la confirmación del pedido](./assets/furniro-checkout.gif)](https://github.com/migueldonaire/furniro-bootcamp-fullstack)
+
 [![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/migueldonaire/furniro-bootcamp-fullstack) [![Proyecto final bootcamp](https://img.shields.io/badge/Proyecto_final_bootcamp-B88E2F?style=for-the-badge)](https://github.com/migueldonaire/furniro-bootcamp-fullstack) [![Trabajo en equipo](https://img.shields.io/badge/Trabajo_en_equipo-34495E?style=for-the-badge)](https://github.com/migueldonaire/furniro-bootcamp-fullstack) [![Checkout](https://img.shields.io/badge/Checkout-34495E?style=for-the-badge)](https://github.com/migueldonaire/furniro-bootcamp-fullstack)
 
 **Stack:** [React](https://react.dev) · [TypeScript](https://www.typescriptlang.org/docs/) · [Vite](https://vite.dev/guide/) · [Redux Toolkit](https://redux-toolkit.js.org/) · [NestJS](https://docs.nestjs.com/) · [PostgreSQL](https://www.postgresql.org/docs/) · [Docker](https://docs.docker.com)
