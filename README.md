@@ -142,6 +142,8 @@ Validar el problema con negocios reales y cerrar el recorrido del primer aviso: 
 
 Aplicación full stack para explorar sitios donde entrenar, guardarlos, organizar entrenamientos y seguir la constancia. Nació como mi proyecto final de DAW, está desplegada y ahora la estoy renovando como beta 2.0 con una dirección visual estoica: piedra, tinta, líneas de registro y verde apagado.
 
+[![Animación estoica de Digital Fit: Explorar, Mis sitios y entrenar](./assets/digital-fit-estoico.gif)](https://github.com/Manuelklk03/Digital-Fit-2.0)
+
 [![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Beta 2.0 en renovación](https://img.shields.io/badge/Beta_2.0_en_renovaci%C3%B3n-A9DE81?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Full stack](https://img.shields.io/badge/Full_stack-34495E?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Proyecto final DAW](https://img.shields.io/badge/Proyecto_final_DAW-34495E?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0)
 
 **Stack:** [Angular](https://angular.dev) · [TypeScript](https://www.typescriptlang.org/docs/) · [Leaflet](https://leafletjs.com/reference.html) · [Java](https://dev.java/learn/) · [Spring Boot](https://docs.spring.io/spring-boot/) · [PostgreSQL](https://www.postgresql.org/docs/) · [Docker](https://docs.docker.com) · [Maven](https://maven.apache.org/guides/)
