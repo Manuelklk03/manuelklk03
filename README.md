@@ -2,13 +2,13 @@
 
 **Desarrollador web full stack · Valencia**
 
-Soy Manuel, titulado en DAW y SMR, y estoy terminando un bootcamp full stack. Busco mi primera oportunidad como desarrollador junior en Valencia o en remoto.
+Soy Manuel, Desarrollador Full Stack Junior titulado en DAW y con el bootcamp Full Stack de The Bridge completado en diciembre de 2026. Trabajo con Java y TypeScript, DevOps y automatización con IA, y busco mi primera oportunidad: Valencia presencial o híbrido, remoto en España.
 
 Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde una enciclopedia interactiva de videojuegos hasta una app de entrenamiento con mapa o una web para un cliente real. Cuido la interfaz, pero también la arquitectura, los datos, la seguridad, los tests y el despliegue que hay detrás.
 
 | Base | Lo que estoy construyendo | Objetivo |
 | --- | --- | --- |
-| DAW · SMR · bootcamp full stack | Productos con identidad propia, documentación y estado honesto | Primera oportunidad junior en Valencia o en remoto |
+| DAW · The Bridge Full Stack (dic 2026) | Productos con identidad propia, documentación y estado honesto | Primera oportunidad junior: Valencia presencial/híbrido, remoto España |
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
 
@@ -257,7 +257,7 @@ Mantener perfil, CV y fichas al día con el estado real de cada proyecto y mejor
 
 ## Sobre mí
 
-Me formé en **Desarrollo de Aplicaciones Web** y **Sistemas Microinformáticos y Redes**, y estoy terminando un bootcamp full stack. Busco mi primer puesto como desarrollador junior. Me interesa tanto lo que la persona ve y usa como lo que hay detrás para que funcione: APIs, datos, seguridad, tests, despliegue y documentación.
+Me formé en **Desarrollo de Aplicaciones Web** y completé el bootcamp Full Stack de The Bridge en diciembre de 2026, donde construí Furniro en equipo. Busco mi primer puesto como desarrollador full stack junior. Me interesa tanto lo que la persona ve y usa como lo que hay detrás para que funcione: APIs, datos, seguridad, tests, despliegue y documentación.
 
 - **Base técnica:** Java, Spring Boot y Angular como stack principal, ampliando React, Next.js, Vue, Node y Python con proyectos reales.
 - **Mirada de producto:** antes de añadir funciones, intento cerrar un recorrido útil, enseñable y probado por personas reales.
@@ -443,4 +443,4 @@ En mis repositorios intento cuidar también el proceso:
 [![Gmail: manuelcp420@gmail.com](https://img.shields.io/badge/Gmail-manuelcp420%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manuelcp420@gmail.com)
 [![Portfolio y CV](https://img.shields.io/badge/Portfolio_y_CV-00855D?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/)
 
-Si encaja un perfil junior con base full stack, proyectos documentados y ganas de aprender en equipo, escríbeme por LinkedIn o correo.
+Si encaja un perfil full stack junior con Java y TypeScript, proyectos documentados y ganas de aprender en equipo, escríbeme por LinkedIn o correo. Valencia presencial o híbrido, remoto en España, incorporación inmediata.
