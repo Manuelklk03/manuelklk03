@@ -12,18 +12,56 @@ Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde u
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
 
-[![Proyectos destacados: ValveDex, PulseWatch, PartePro, Digital Fit y Portfolio personal. Ver proyectos.](./assets/proyectos-animados.svg)](#proyectos)
+[![Proyectos destacados: Furniro, ValveDex, PulseWatch, PartePro, Digital Fit y Portfolio personal. Ver proyectos.](./assets/proyectos-animados.svg)](#proyectos)
 
 ## Proyectos
 
 | Proyecto | Estado | Qué demuestra |
 | --- | --- | --- |
+| [Furniro](#ficha-furniro) | Proyecto final de bootcamp, presentado | React, NestJS, PostgreSQL, checkout y trabajo en equipo con CI/CD |
 | [ValveDex](#ficha-valvedex) | v1.0 en curso | Next.js, TypeScript, 3D e identidad visual por universo y juego |
 | [PulseWatch](#ficha-pulsewatch) | Diseño y fase inicial | API, worker, incidencias y seguridad frente a SSRF |
 | [PartePro](#ficha-partepro) | Base frontend y validación | Vue 3, flujo de avisos y producto para técnicos a domicilio |
 | [Digital Fit](#ficha-digital-fit) | Beta 2.0 en cierre | Angular, Spring Boot, PostgreSQL, mapas y despliegue |
 | [Portfolio personal](https://manuelcasinos.es/) | Publicado | Astro, React, Three.js, terminal interactiva y CV |
 
+
+### 🛋️ [Furniro](https://github.com/migueldonaire/furniro-bootcamp-fullstack) · Tienda online de muebles
+
+Tienda online de muebles construida en equipo durante las últimas tres semanas del bootcamp Full Stack de The Bridge en Valencia, trabajando como una empresa real: tarjetas en Jira, ramas por tarea, pull requests pequeñas con revisión de código, checks automáticos y despliegue continuo a staging. Mi parte fue el equipo del checkout: el flujo completo de compra, desde el carrito hasta la confirmación del pedido.
+
+[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/migueldonaire/furniro-bootcamp-fullstack) [![Proyecto final bootcamp](https://img.shields.io/badge/Proyecto_final_bootcamp-B88E2F?style=for-the-badge)](https://github.com/migueldonaire/furniro-bootcamp-fullstack) [![Trabajo en equipo](https://img.shields.io/badge/Trabajo_en_equipo-34495E?style=for-the-badge)](https://github.com/migueldonaire/furniro-bootcamp-fullstack) [![Checkout](https://img.shields.io/badge/Checkout-34495E?style=for-the-badge)](https://github.com/migueldonaire/furniro-bootcamp-fullstack)
+
+**Stack:** [React](https://react.dev) · [TypeScript](https://www.typescriptlang.org/docs/) · [Vite](https://vite.dev/guide/) · [Redux Toolkit](https://redux-toolkit.js.org/) · [NestJS](https://docs.nestjs.com/) · [PostgreSQL](https://www.postgresql.org/docs/) · [Docker](https://docs.docker.com)
+
+<p>
+  <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" width="44" height="44" /></a>
+  <a href="https://www.typescriptlang.org/docs/"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" width="44" height="44" /></a>
+  <a href="https://vite.dev/guide/"><img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" width="44" height="44" /></a>
+  <a href="https://redux-toolkit.js.org/"><img src="https://skillicons.dev/icons?i=redux&theme=dark" alt="Redux Toolkit" width="44" height="44" /></a>
+  <a href="https://docs.nestjs.com/"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" alt="NestJS" width="44" height="44" /></a>
+  <a href="https://www.postgresql.org/docs/"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" width="44" height="44" /></a>
+  <a href="https://docs.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" width="44" height="44" /></a>
+</p>
+
+<a name="ficha-furniro"></a>
+<details>
+<summary><strong>Arquitectura y estado</strong> · Furniro</summary>
+
+[![Último commit de Furniro](https://img.shields.io/github/last-commit/migueldonaire/furniro-bootcamp-fullstack?style=flat-square&label=%C3%9Altimo%20commit&color=B88E2F)](https://github.com/migueldonaire/furniro-bootcamp-fullstack/commits/) [![PR abiertas de Furniro](https://img.shields.io/github/issues-pr/migueldonaire/furniro-bootcamp-fullstack?style=flat-square&label=PR%20abiertas&color=B88E2F)](https://github.com/migueldonaire/furniro-bootcamp-fullstack/pulls)
+
+**Estado del proyecto**  
+Proyecto final del bootcamp, presentado y defendido el 17 de diciembre de 2026. La plataforma quedó completa: catálogo con filtros y búsqueda, ficha de producto, carrito, checkout con confirmación de pedido, cuentas de cliente y panel de administración.
+
+**Cómo está construido**  
+Tres piezas en un mismo repositorio: la tienda y el backoffice en React y TypeScript con Vite, Redux Toolkit, React Router y React Hook Form con Zod, compartiendo una librería de componentes propia (@furniro/ui); y una API en NestJS con PostgreSQL, JWT, Swagger y validación de datos. Tests con Vitest y Testing Library en el frontend y Jest y Supertest en el backend, base de datos con Docker Compose y despliegue a staging al fusionar en main.
+
+**En qué me centré**  
+El equipo del checkout, junto a un compañero: carrito, dirección de entrega, resumen con IVA y envío, métodos de pago y confirmación, incluido el detalle de crear el pedido al pagar para no reservar stock sin pago. También revisión de código de otros equipos y defensa técnica en la presentación final.
+
+[Cómo trabajamos](https://github.com/migueldonaire/furniro-bootcamp-fullstack/blob/main/docs/how-we-work.md) · [![Ver cambios](https://img.shields.io/badge/Ver_cambios-34495E?style=flat-square)](https://github.com/migueldonaire/furniro-bootcamp-fullstack/pulls)
+
+</details>
 
 ### λ [ValveDex](https://github.com/Manuelklk03/ValveDex) · El universo de Valve
 
