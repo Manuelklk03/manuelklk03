@@ -8,7 +8,7 @@ Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde u
 
 | Base | Lo que estoy construyendo | Objetivo |
 | --- | --- | --- |
-| DAW · The Bridge Full Stack (dic 2026) | Productos con identidad propia, documentación y estado honesto | Primera oportunidad junior: Valencia presencial/híbrido, remoto donde sea |
+| DAW (2024-2026)<br>Bootcamp Full Stack de The Bridge (dic 2026) | Productos con identidad propia, documentación y estado honesto | Primera oportunidad junior: Valencia presencial/híbrido, remoto donde sea |
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
 
