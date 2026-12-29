@@ -1,4 +1,4 @@
-<h1><a href="#sobre-mí"><img src="./assets/cabecera-perfil-v2.svg" alt="Manuel Casinos Pérez · Ir a Sobre mí" width="680" height="168" /></a></h1>
+<h1><a href="#sobre-mí"><img src="./assets/cabecera-perfil-v2.svg" alt="Manuel Casinos Pérez · Ir a Sobre mí" width="880" height="220" /></a></h1>
 
 **Desarrollador web full stack · Valencia**
 
@@ -11,8 +11,6 @@ Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde u
 | DAW (2024-2026)<br>Bootcamp Full Stack de The Bridge (dic 2026) | Productos con identidad propia, documentación y estado honesto | Primera oportunidad junior: Valencia presencial/híbrido, remoto donde sea |
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
-
-<p align="center"><img src="./assets/stack-marquee.svg" alt="Stack en movimiento: Java, Spring Boot, Angular, React, Next.js, TypeScript, PostgreSQL, Docker y CI/CD" width="680" /></p>
 
 [![Proyectos destacados: ValveDex, PulseWatch, PartePro, Digital Fit, Furniro y Portfolio personal. Ver proyectos.](./assets/proyectos-animados.svg)](#proyectos)
 
@@ -258,8 +256,6 @@ Mantener perfil, CV y fichas al día con el estado real de cada proyecto y mejor
 
 </details>
 
-<p align="center"><img src="./assets/divider.svg" alt="" width="680" /></p>
-
 ## Sobre mí
 
 Me formé en **Desarrollo de Aplicaciones Web** y completé el bootcamp Full Stack de The Bridge en diciembre de 2026, donde construí Furniro en equipo. Busco mi primer puesto como desarrollador full stack junior. Me interesa tanto lo que la persona ve y usa como lo que hay detrás para que funcione: APIs, datos, seguridad, tests, despliegue y documentación.
@@ -366,8 +362,6 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 
 </details>
 
-<p align="center"><img src="./assets/divider.svg" alt="" width="680" /></p>
-
 ## Tecnologías
 
 ### Con las que ya trabajo
@@ -444,11 +438,8 @@ En mis repositorios intento cuidar también el proceso:
 
 [Ver el calendario de contribuciones y la actividad actual en GitHub](https://github.com/Manuelklk03#contribution-activity)
 
-<p align="center"><img src="./assets/divider.svg" alt="" width="680" /></p>
-
 ## Contacto
 
-<p align="center"><a href="https://manuelcasinos.es/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cta-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cta-light.svg"><img src="./assets/cta-dark.svg" width="680" alt="Primera oportunidad Full Stack Junior: portfolio y CV"></picture></a></p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-casinos-perez-valencia-desarrollador-full-stack-junior-java-typescript-react-angular-remoto/)
 [![Gmail: manuelcp420@gmail.com](https://img.shields.io/badge/Gmail-manuelcp420%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manuelcp420@gmail.com)

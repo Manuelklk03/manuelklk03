@@ -1,103 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 120" width="648" height="120" role="img" aria-labelledby="title" font-family="system-ui, sans-serif">
-  <title id="title">Proyectos destacados</title>
-  <style>
-    .slide { opacity: 0; animation: show 24s ease-in-out infinite; animation-delay: var(--offset); }
-    @keyframes show {
-      0% { opacity: 0; transform: translateY(5px); }
-      1.5%, 14% { opacity: 1; transform: translateY(0); }
-      16.7%, 100% { opacity: 0; transform: translateY(-5px); }
-    }
-    .progress { transform-origin: 20px 108px; animation: progress 24s linear infinite; }
-    @keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-    @media (prefers-reduced-motion: reduce) { .progress { animation: none; }
-      .slide { animation: none; }
-      .s1 { opacity: 1; }
-    }
-  </style>
-  <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#39876f"/>
-  <g class="slide s1" style="--offset:0s">
-    <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#f7aa61"/>
-    <rect x="20" y="24" width="4" height="64" rx="2" fill="#f7aa61"/>
-    <text x="38" y="50" fill="#f7aa61" font-size="28" font-weight="700">ValveDex</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Cinco sagas · identidad por universo · v1.0 en curso</text>
-    <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#f7aa61"/>
-    <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="168" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <text x="548" y="76" fill="#f7aa61" font-size="42" font-weight="700">λ</text>
-    <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#f7aa61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g class="slide s2" style="--offset:4s">
-    <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#79d7ff"/>
-    <rect x="20" y="24" width="4" height="64" rx="2" fill="#79d7ff"/>
-    <text x="38" y="50" fill="#79d7ff" font-size="28" font-weight="700">PulseWatch</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Webs y APIs · incidencias · diseño y fase inicial</text>
-    <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#79d7ff"/>
-    <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="168" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <path d="M512 62h18l8-18 14 34 9-16h24" fill="none" stroke="#79d7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#79d7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g class="slide s3" style="--offset:8s">
-    <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#c6b3ff"/>
-    <rect x="20" y="24" width="4" height="64" rx="2" fill="#c6b3ff"/>
-    <text x="38" y="50" fill="#c6b3ff" font-size="28" font-weight="700">PartePro</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Base frontend · validación con oficios pendiente</text>
-    <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#c6b3ff"/>
-    <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="168" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <path d="M516 78c22-30 38 8 62-24" fill="none" stroke="#c6b3ff" stroke-width="3" stroke-linecap="round"/><circle cx="516" cy="78" r="5" fill="#c6b3ff"/><circle cx="578" cy="54" r="5" fill="#c6b3ff"/>
-    <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#c6b3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g class="slide s4" style="--offset:12s">
-    <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#b2ec85"/>
-    <rect x="20" y="24" width="4" height="64" rx="2" fill="#b2ec85"/>
-    <text x="38" y="50" fill="#b2ec85" font-size="28" font-weight="700">Digital Fit</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Desplegado · diseño final · Explorar y Mis sitios</text>
-    <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#b2ec85"/>
-    <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="168" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <path d="M548 82s-24-22-24-38a24 24 0 1 1 48 0c0 16-24 38-24 38Z" fill="none" stroke="#b2ec85" stroke-width="3"/><circle cx="548" cy="44" r="8" fill="none" stroke="#b2ec85" stroke-width="3"/>
-    <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#b2ec85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g class="slide s5" style="--offset:16s">
-    <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#d9a441"/>
-    <rect x="20" y="24" width="4" height="64" rx="2" fill="#d9a441"/>
-    <text x="38" y="50" fill="#d9a441" font-size="28" font-weight="700">Furniro</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Tienda de muebles · checkout · proyecto final en equipo</text>
-    <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#d9a441"/>
-    <rect x="168" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <path d="M512 44h10l6 30h44l6-22H528" fill="none" stroke="#d9a441" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="532" cy="84" r="4" fill="#d9a441"/><circle cx="566" cy="84" r="4" fill="#d9a441"/>
-    <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#d9a441" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g class="slide s6" style="--offset:20s">
-    <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#85ffc5"/>
-    <rect x="20" y="24" width="4" height="64" rx="2" fill="#85ffc5"/>
-    <text x="38" y="50" fill="#85ffc5" font-size="28" font-weight="700">Portfolio personal</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Web publicada · Matrix · terminal y CV</text>
-    <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="116" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="142" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
-    <rect x="168" y="96" width="17" height="3" rx="1.5" fill="#85ffc5"/>
-    <text x="512" y="76" fill="#85ffc5" font-family="Consolas, Menlo, monospace" font-size="30" font-weight="700">&gt;_</text>
-    <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#85ffc5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <rect class="progress" x="20" y="106" width="608" height="3" rx="1.5" fill="#69f4bd" opacity=".75"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-labelledby="title">
+<title id="title">Proyectos destacados de Manuel Casinos Pérez</title>
+<style>
+.slide{opacity:0;animation:show 24s cubic-bezier(.22,1,.36,1) infinite;animation-delay:var(--d)}
+.seg{animation:seg 24s linear infinite;animation-delay:var(--d);transform-origin:left center}
+@keyframes show{0%{opacity:0;transform:translateX(18px)}2%,14.7%{opacity:1;transform:translateX(0)}16.7%,100%{opacity:0;transform:translateX(-18px)}}
+@keyframes seg{0%{transform:scaleX(0)}16.7%,100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.slide{animation:none}.s1{opacity:1}.seg{animation:none}}
+</style>
+<g class="slide s1" style="--d:0s">
+<rect x="1" y="1" width="878" height="208" rx="20" fill="#0b1512" stroke="#f2994a" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="800" cy="20" r="120" fill="#f2994a" opacity=".07"/>
+<text x="48" y="54" font-family="Consolas,Menlo,monospace" font-size="14" letter-spacing="3" fill="#f2994a">01 / 06 · V1.0 EN CURSO</text>
+<text x="46" y="104" font-family="system-ui,sans-serif" font-size="42" font-weight="800" letter-spacing="-.5" fill="#f2f7f4">ValveDex</text>
+<text x="48" y="138" font-family="system-ui,sans-serif" font-size="20" fill="#c4d6cc">Enciclopedia interactiva de Valve — Cinco sagas con identidad propia · intro y mapa 3D</text>
+<text x="48" y="166" font-family="Consolas,Menlo,monospace" font-size="15" fill="#f2994a">Next.js · TypeScript · Three.js</text>
+<text x="760" y="128" font-family="Consolas,Menlo,monospace" font-size="72" font-weight="700" fill="#f2994a" opacity=".9">λ</text>
+<rect x="48" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect class="seg" style="--d:0s;transform-origin:48px 184px" x="48" y="182" width="44" height="4" rx="2" fill="#f2994a"/><rect x="100" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="152" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="204" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="256" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="308" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/>
+</g>
+<g class="slide s2" style="--d:4s">
+<rect x="1" y="1" width="878" height="208" rx="20" fill="#0b1512" stroke="#64c8ef" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="800" cy="20" r="120" fill="#64c8ef" opacity=".07"/>
+<text x="48" y="54" font-family="Consolas,Menlo,monospace" font-size="14" letter-spacing="3" fill="#64c8ef">02 / 06 · DISEÑO Y FASE INICIAL</text>
+<text x="46" y="104" font-family="system-ui,sans-serif" font-size="42" font-weight="800" letter-spacing="-.5" fill="#f2f7f4">PulseWatch</text>
+<text x="48" y="138" font-family="system-ui,sans-serif" font-size="20" fill="#c4d6cc">Monitorización de webs y APIs — Historial, tiempos de respuesta e incidencias</text>
+<text x="48" y="166" font-family="Consolas,Menlo,monospace" font-size="15" fill="#64c8ef">FastAPI · React · PostgreSQL</text>
+<text x="760" y="128" font-family="Consolas,Menlo,monospace" font-size="72" font-weight="700" fill="#64c8ef" opacity=".9">∿</text>
+<rect x="48" y="182" width="44" height="4" rx="2" fill="#64c8ef"/><rect x="100" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect class="seg" style="--d:4s;transform-origin:100px 184px" x="100" y="182" width="44" height="4" rx="2" fill="#64c8ef"/><rect x="152" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="204" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="256" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="308" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/>
+</g>
+<g class="slide s3" style="--d:8s">
+<rect x="1" y="1" width="878" height="208" rx="20" fill="#0b1512" stroke="#c6b3ff" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="800" cy="20" r="120" fill="#c6b3ff" opacity=".07"/>
+<text x="48" y="54" font-family="Consolas,Menlo,monospace" font-size="14" letter-spacing="3" fill="#c6b3ff">03 / 06 · BASE FRONTEND · VALIDACIÓN</text>
+<text x="46" y="104" font-family="system-ui,sans-serif" font-size="42" font-weight="800" letter-spacing="-.5" fill="#f2f7f4">PartePro</text>
+<text x="48" y="138" font-family="system-ui,sans-serif" font-size="20" fill="#c4d6cc">Avisos e intervenciones — Aviso → visita → parte, para técnicos a domicilio</text>
+<text x="48" y="166" font-family="Consolas,Menlo,monospace" font-size="15" fill="#c6b3ff">Vue 3 · TypeScript</text>
+<text x="760" y="128" font-family="Consolas,Menlo,monospace" font-size="72" font-weight="700" fill="#c6b3ff" opacity=".9">✓</text>
+<rect x="48" y="182" width="44" height="4" rx="2" fill="#c6b3ff"/><rect x="100" y="182" width="44" height="4" rx="2" fill="#c6b3ff"/><rect x="152" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect class="seg" style="--d:8s;transform-origin:152px 184px" x="152" y="182" width="44" height="4" rx="2" fill="#c6b3ff"/><rect x="204" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="256" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="308" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/>
+</g>
+<g class="slide s4" style="--d:12s">
+<rect x="1" y="1" width="878" height="208" rx="20" fill="#0b1512" stroke="#a9de81" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="800" cy="20" r="120" fill="#a9de81" opacity=".07"/>
+<text x="48" y="54" font-family="Consolas,Menlo,monospace" font-size="14" letter-spacing="3" fill="#a9de81">04 / 06 · DESPLEGADO · DISEÑO FINAL</text>
+<text x="46" y="104" font-family="system-ui,sans-serif" font-size="42" font-weight="800" letter-spacing="-.5" fill="#f2f7f4">Digital Fit</text>
+<text x="48" y="138" font-family="system-ui,sans-serif" font-size="20" fill="#c4d6cc">Dónde entrenar, con constancia — Explorar sitios, guardarlos y seguir tu progreso</text>
+<text x="48" y="166" font-family="Consolas,Menlo,monospace" font-size="15" fill="#a9de81">Angular · Spring Boot · Leaflet</text>
+<text x="760" y="128" font-family="Consolas,Menlo,monospace" font-size="72" font-weight="700" fill="#a9de81" opacity=".9">◎</text>
+<rect x="48" y="182" width="44" height="4" rx="2" fill="#a9de81"/><rect x="100" y="182" width="44" height="4" rx="2" fill="#a9de81"/><rect x="152" y="182" width="44" height="4" rx="2" fill="#a9de81"/><rect x="204" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect class="seg" style="--d:12s;transform-origin:204px 184px" x="204" y="182" width="44" height="4" rx="2" fill="#a9de81"/><rect x="256" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect x="308" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/>
+</g>
+<g class="slide s5" style="--d:16s">
+<rect x="1" y="1" width="878" height="208" rx="20" fill="#0b1512" stroke="#d9a441" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="800" cy="20" r="120" fill="#d9a441" opacity=".07"/>
+<text x="48" y="54" font-family="Consolas,Menlo,monospace" font-size="14" letter-spacing="3" fill="#d9a441">05 / 06 · PROYECTO FINAL PRESENTADO</text>
+<text x="46" y="104" font-family="system-ui,sans-serif" font-size="42" font-weight="800" letter-spacing="-.5" fill="#f2f7f4">Furniro</text>
+<text x="48" y="138" font-family="system-ui,sans-serif" font-size="20" fill="#c4d6cc">Tienda online de muebles — Checkout en equipo con GitHub Flow y CI/CD</text>
+<text x="48" y="166" font-family="Consolas,Menlo,monospace" font-size="15" fill="#d9a441">React · NestJS · PostgreSQL</text>
+<text x="760" y="128" font-family="Consolas,Menlo,monospace" font-size="72" font-weight="700" fill="#d9a441" opacity=".9">▦</text>
+<rect x="48" y="182" width="44" height="4" rx="2" fill="#d9a441"/><rect x="100" y="182" width="44" height="4" rx="2" fill="#d9a441"/><rect x="152" y="182" width="44" height="4" rx="2" fill="#d9a441"/><rect x="204" y="182" width="44" height="4" rx="2" fill="#d9a441"/><rect x="256" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect class="seg" style="--d:16s;transform-origin:256px 184px" x="256" y="182" width="44" height="4" rx="2" fill="#d9a441"/><rect x="308" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/>
+</g>
+<g class="slide s6" style="--d:20s">
+<rect x="1" y="1" width="878" height="208" rx="20" fill="#0b1512" stroke="#69f4bd" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="800" cy="20" r="120" fill="#69f4bd" opacity=".07"/>
+<text x="48" y="54" font-family="Consolas,Menlo,monospace" font-size="14" letter-spacing="3" fill="#69f4bd">06 / 06 · PUBLICADO</text>
+<text x="46" y="104" font-family="system-ui,sans-serif" font-size="42" font-weight="800" letter-spacing="-.5" fill="#f2f7f4">Portfolio personal</text>
+<text x="48" y="138" font-family="system-ui,sans-serif" font-size="20" fill="#c4d6cc">Experiencia Matrix — Terminal interactiva, proyectos y CV</text>
+<text x="48" y="166" font-family="Consolas,Menlo,monospace" font-size="15" fill="#69f4bd">Astro · React · Three.js</text>
+<text x="760" y="128" font-family="Consolas,Menlo,monospace" font-size="72" font-weight="700" fill="#69f4bd" opacity=".9">>_</text>
+<rect x="48" y="182" width="44" height="4" rx="2" fill="#69f4bd"/><rect x="100" y="182" width="44" height="4" rx="2" fill="#69f4bd"/><rect x="152" y="182" width="44" height="4" rx="2" fill="#69f4bd"/><rect x="204" y="182" width="44" height="4" rx="2" fill="#69f4bd"/><rect x="256" y="182" width="44" height="4" rx="2" fill="#69f4bd"/><rect x="308" y="182" width="44" height="4" rx="2" fill="#2c4a3e"/><rect class="seg" style="--d:20s;transform-origin:308px 184px" x="308" y="182" width="44" height="4" rx="2" fill="#69f4bd"/>
+</g>
 </svg>

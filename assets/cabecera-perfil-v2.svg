@@ -1,54 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 168" width="680" height="168" role="img" aria-labelledby="title">
-  <title id="title">Manuel Casinos Pérez</title>
-  <style>
-    .scan { animation: sweep 3.8s linear infinite; }
-    .cursor { animation: pulse 1.3s ease-in-out infinite alternate; }
-    .role { opacity: 0; animation: role 12s ease-in-out infinite; }
-    .r2 { animation-delay: 4s; } .r3 { animation-delay: 8s; }
-    .dot { animation: pulse 1.6s ease-in-out infinite alternate; }
-    @keyframes role { 0% { opacity: 0; transform: translateY(4px); } 4%, 29% { opacity: 1; transform: translateY(0); } 33%, 100% { opacity: 0; transform: translateY(-4px); } }
-    @keyframes sweep { from { transform: translateX(-180px); } to { transform: translateX(720px); } }
-    @keyframes pulse { from { opacity: .38; } to { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) {
-      .scan { display: none; }
-      .cursor, .dot { animation: none; } .role { animation: none; } .r1 { opacity: 1; }
-    }
-  </style>
-  <defs>
-    <linearGradient id="panel" x2="100%" y2="100%">
-      <stop stop-color="#102c26"/><stop offset="1" stop-color="#0a1319"/>
-    </linearGradient>
-    <linearGradient id="shine">
-      <stop stop-color="#69f4bd" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#69f4bd" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="678" height="166" rx="17"/></clipPath>
-    <text id="name" x="118" y="78" font-family="Consolas, Menlo, monospace" font-size="43" font-weight="700" textLength="474" lengthAdjust="spacingAndGlyphs">Manuel Casinos Pérez</text>
-    <clipPath id="letters"><use href="#name"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="680" height="168" fill="url(#panel)"/>
-    <path d="M610 0v146m20-146v146m20-146v146m20-146v146M610 24h70m-70 24h70m-70 24h70m-70 24h70m-70 24h70" fill="none" stroke="#6bdfb2" stroke-opacity=".14"/>
-    <rect y="162" width="680" height="6" fill="#265749"/>
-    <rect class="scan" y="162" width="180" height="6" fill="url(#shine)"/>
-  </g>
-  <rect x="1" y="1" width="678" height="166" rx="17" fill="none" stroke="#39876f" stroke-width="2"/>
-  <rect x="24" y="33" width="72" height="72" rx="12" fill="#0a201b" stroke="#39876f"/>
-  <path d="m46 55 14 14-14 14" fill="none" stroke="#79ffbe" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="cursor" d="M67 84h10" stroke="#79ffbe" stroke-width="4" stroke-linecap="round"/>
-  <use href="#name" fill="#9beac5"/>
-  <text x="121" y="108" font-family="Consolas, Menlo, monospace" font-size="15" letter-spacing="3" fill="#79d7b2">FULL STACK · VALENCIA · REMOTO</text>
-  <g aria-hidden="true">
-    <circle cx="548" cy="103" r="5" fill="#f7aa61"/><circle cx="568" cy="103" r="5" fill="#79d7ff"/>
-    <circle cx="588" cy="103" r="5" fill="#c6b3ff"/><circle cx="608" cy="103" r="5" fill="#b2ec85"/>
-    <circle cx="628" cy="103" r="5" fill="#85ffc5"/>
-  </g>
-  <g clip-path="url(#letters)"><rect class="scan" y="30" width="180" height="58" fill="url(#shine)"/></g>
-  <circle class="dot" cx="126" cy="132" r="5" fill="#79ffbe"/>
-  <g font-family="Consolas, Menlo, monospace" font-size="15" fill="#d7e5ea">
-    <text class="role r1" x="142" y="137">Java · Spring Boot · APIs REST · PostgreSQL</text>
-    <text class="role r2" x="142" y="137">Angular · React · Next.js · TypeScript</text>
-    <text class="role r3" x="142" y="137">Docker · CI/CD · DevOps · automatización con IA</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-labelledby="title">
+<title id="title">Manuel Casinos Pérez — Desarrollador Full Stack Junior en Valencia</title>
+<style>
+.scan{animation:sweep 6s cubic-bezier(.22,1,.36,1) infinite}
+.cursor{animation:blink 1.4s steps(1) infinite}
+@keyframes sweep{0%{transform:translateX(-240px)}55%,100%{transform:translateX(940px)}}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.scan{display:none}.cursor{animation:none}}
+</style>
+<defs>
+<linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#0d1f1a"/><stop offset="1" stop-color="#081114"/></linearGradient>
+<linearGradient id="shine"><stop stop-color="#69f4bd" stop-opacity="0"/><stop offset=".5" stop-color="#69f4bd" stop-opacity=".16"/><stop offset="1" stop-color="#69f4bd" stop-opacity="0"/></linearGradient>
+<clipPath id="frame"><rect x="1" y="1" width="878" height="218" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="880" height="220" fill="url(#panel)"/>
+<circle cx="790" cy="-40" r="170" fill="#2fbf71" opacity=".08"/>
+<circle cx="790" cy="-40" r="110" fill="#2fbf71" opacity=".07"/>
+<rect class="scan" width="240" height="220" fill="url(#shine)"/>
+<rect y="216" width="880" height="4" fill="#2fbf71"/>
+</g>
+<rect x="1" y="1" width="878" height="218" rx="20" fill="none" stroke="#2c4a3e" stroke-width="1.5"/>
+<text x="48" y="58" font-family="Consolas,Menlo,monospace" font-size="15" letter-spacing="4" fill="#69f4bd">FULL STACK · VALENCIA · REMOTO</text>
+<text x="46" y="118" font-family="system-ui,sans-serif" font-size="52" font-weight="800" letter-spacing="-1" fill="#f2f7f4">Manuel Casinos Pérez</text>
+<text x="48" y="156" font-family="system-ui,sans-serif" font-size="21" fill="#a7beb2">Construyo aplicaciones completas: interfaz, APIs, datos y despliegue.</text>
+<text x="48" y="192" font-family="Consolas,Menlo,monospace" font-size="16" fill="#7fae97">Java · Spring Boot · Angular · React · Next.js · TypeScript</text>
+<rect class="cursor" x="610" y="178" width="10" height="18" fill="#69f4bd"/>
+<text x="742" y="196" font-family="Consolas,Menlo,monospace" font-size="64" font-weight="700" fill="#f2994a">λ</text>
 </svg>
