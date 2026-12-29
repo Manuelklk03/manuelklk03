@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 146" width="680" height="146" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 168" width="680" height="168" role="img" aria-labelledby="title">
   <title id="title">Manuel Casinos Pérez</title>
   <style>
     .scan { animation: sweep 3.8s linear infinite; }
     .cursor { animation: pulse 1.3s ease-in-out infinite alternate; }
+    .role { opacity: 0; animation: role 12s ease-in-out infinite; }
+    .r2 { animation-delay: 4s; } .r3 { animation-delay: 8s; }
+    .dot { animation: pulse 1.6s ease-in-out infinite alternate; }
+    @keyframes role { 0% { opacity: 0; transform: translateY(4px); } 4%, 29% { opacity: 1; transform: translateY(0); } 33%, 100% { opacity: 0; transform: translateY(-4px); } }
     @keyframes sweep { from { transform: translateX(-180px); } to { transform: translateX(720px); } }
     @keyframes pulse { from { opacity: .38; } to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
       .scan { display: none; }
-      .cursor { animation: none; }
+      .cursor, .dot { animation: none; } .role { animation: none; } .r1 { opacity: 1; }
     }
   </style>
   <defs>
@@ -19,17 +23,17 @@
       <stop offset=".5" stop-color="#ffffff"/>
       <stop offset="1" stop-color="#69f4bd" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="678" height="144" rx="17"/></clipPath>
+    <clipPath id="frame"><rect x="1" y="1" width="678" height="166" rx="17"/></clipPath>
     <text id="name" x="118" y="78" font-family="Consolas, Menlo, monospace" font-size="43" font-weight="700" textLength="474" lengthAdjust="spacingAndGlyphs">Manuel Casinos Pérez</text>
     <clipPath id="letters"><use href="#name"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="680" height="146" fill="url(#panel)"/>
+    <rect width="680" height="168" fill="url(#panel)"/>
     <path d="M610 0v146m20-146v146m20-146v146m20-146v146M610 24h70m-70 24h70m-70 24h70m-70 24h70m-70 24h70" fill="none" stroke="#6bdfb2" stroke-opacity=".14"/>
-    <rect y="140" width="680" height="6" fill="#265749"/>
-    <rect class="scan" y="140" width="180" height="6" fill="url(#shine)"/>
+    <rect y="162" width="680" height="6" fill="#265749"/>
+    <rect class="scan" y="162" width="180" height="6" fill="url(#shine)"/>
   </g>
-  <rect x="1" y="1" width="678" height="144" rx="17" fill="none" stroke="#39876f" stroke-width="2"/>
+  <rect x="1" y="1" width="678" height="166" rx="17" fill="none" stroke="#39876f" stroke-width="2"/>
   <rect x="24" y="33" width="72" height="72" rx="12" fill="#0a201b" stroke="#39876f"/>
   <path d="m46 55 14 14-14 14" fill="none" stroke="#79ffbe" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <path class="cursor" d="M67 84h10" stroke="#79ffbe" stroke-width="4" stroke-linecap="round"/>
@@ -41,4 +45,10 @@
     <circle cx="628" cy="103" r="5" fill="#85ffc5"/>
   </g>
   <g clip-path="url(#letters)"><rect class="scan" y="30" width="180" height="58" fill="url(#shine)"/></g>
+  <circle class="dot" cx="126" cy="132" r="5" fill="#79ffbe"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="15" fill="#d7e5ea">
+    <text class="role r1" x="142" y="137">Java · Spring Boot · APIs REST · PostgreSQL</text>
+    <text class="role r2" x="142" y="137">Angular · React · Next.js · TypeScript</text>
+    <text class="role r3" x="142" y="137">Docker · CI/CD · DevOps · automatización con IA</text>
+  </g>
 </svg>

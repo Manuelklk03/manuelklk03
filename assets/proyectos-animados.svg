@@ -7,7 +7,9 @@
       1.5%, 14% { opacity: 1; transform: translateY(0); }
       16.7%, 100% { opacity: 0; transform: translateY(-5px); }
     }
-    @media (prefers-reduced-motion: reduce) {
+    .progress { transform-origin: 20px 108px; animation: progress 24s linear infinite; }
+    @keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .progress { animation: none; }
       .slide { animation: none; }
       .s1 { opacity: 1; }
     }
@@ -59,7 +61,7 @@
     <rect x="1" y="1" width="646" height="118" rx="14" fill="#111c22" stroke="#b2ec85"/>
     <rect x="20" y="24" width="4" height="64" rx="2" fill="#b2ec85"/>
     <text x="38" y="50" fill="#b2ec85" font-size="28" font-weight="700">Digital Fit</text>
-    <text x="38" y="77" fill="#d7e5ea" font-size="16">Beta 2.0 estoica · Explorar y Mis sitios</text>
+    <text x="38" y="77" fill="#d7e5ea" font-size="16">Desplegado · diseño final · Explorar y Mis sitios</text>
     <rect x="38" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="64" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
     <rect x="90" y="96" width="17" height="3" rx="1.5" fill="#31434b"/>
@@ -97,4 +99,5 @@
     <text x="512" y="76" fill="#85ffc5" font-family="Consolas, Menlo, monospace" font-size="30" font-weight="700">&gt;_</text>
     <path d="M608 51h16m-6-6 6 6-6 6" fill="none" stroke="#85ffc5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
+  <rect class="progress" x="20" y="106" width="608" height="3" rx="1.5" fill="#69f4bd" opacity=".75"/>
 </svg>

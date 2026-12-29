@@ -1,36 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-dark.svg" width="100%" alt="Manuel Casinos Pérez, desarrollador Full Stack Junior en Valencia. Valencia presencial o híbrido, remoto donde acepten residentes en España.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-    <img src="./assets/stack-dark.svg" width="100%" alt="Stack: Java y Spring Boot, Angular, React, Next.js y TypeScript, PostgreSQL, Docker, CI/CD y automatización con IA.">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Manuelklk03/ValveDex">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/valvedex-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/valvedex-light.svg">
-      <img src="./assets/valvedex-dark.svg" width="100%" alt="ValveDex: enciclopedia interactiva de Valve, cinco sagas con identidad propia, intro y mapa 3D, v1.0 en curso.">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
-    <img src="./assets/projects-dark.svg" width="100%" alt="Proyectos: Digital Fit, Furniro, PulseWatch, PartePro, Cerrajería NOA y Portfolio.">
-  </picture>
-</p>
+<h1><a href="#sobre-mí"><img src="./assets/cabecera-perfil-v2.svg" alt="Manuel Casinos Pérez · Ir a Sobre mí" width="680" height="168" /></a></h1>
 
 **Desarrollador web full stack · Valencia**
 
@@ -44,6 +12,7 @@ Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde u
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
 
+[![Proyectos destacados: ValveDex, PulseWatch, PartePro, Digital Fit, Furniro y Portfolio personal. Ver proyectos.](./assets/proyectos-animados.svg)](#proyectos)
 
 ## Proyectos
 
@@ -475,5 +444,3 @@ En mis repositorios intento cuidar también el proceso:
 [![Portfolio y CV](https://img.shields.io/badge/Portfolio_y_CV-00855D?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/)
 
 Si encaja un perfil full stack junior con Java y TypeScript, proyectos documentados y ganas de aprender en equipo, escríbeme por LinkedIn o correo. Valencia presencial o híbrido, remoto España, Europa o donde sea, si aceptan residentes en España, incorporación inmediata.
-
-<!-- Tarjetas superiores generadas con tools/build.py; editar los datos allí y ejecutar: python3 tools/build.py -->
