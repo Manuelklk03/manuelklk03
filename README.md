@@ -1,4 +1,36 @@
-<h1><a href="#sobre-mí"><img src="./assets/cabecera-perfil-v2.svg" alt="Manuel Casinos Pérez · Ir a Sobre mí" width="680" height="146" /></a></h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-dark.svg" width="100%" alt="Manuel Casinos Pérez, desarrollador Full Stack Junior en Valencia. Valencia presencial o híbrido, remoto donde acepten residentes en España.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img src="./assets/stack-dark.svg" width="100%" alt="Stack: Java y Spring Boot, Angular, React, Next.js y TypeScript, PostgreSQL, Docker, CI/CD y automatización con IA.">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Manuelklk03/ValveDex">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/valvedex-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/valvedex-light.svg">
+      <img src="./assets/valvedex-dark.svg" width="100%" alt="ValveDex: enciclopedia interactiva de Valve, cinco sagas con identidad propia, intro y mapa 3D, v1.0 en curso.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
+    <img src="./assets/projects-dark.svg" width="100%" alt="Proyectos: Digital Fit, Furniro, PulseWatch, PartePro, Cerrajería NOA y Portfolio.">
+  </picture>
+</p>
 
 **Desarrollador web full stack · Valencia**
 
@@ -12,7 +44,6 @@ Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde u
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
 
-[![Proyectos destacados: ValveDex, PulseWatch, PartePro, Digital Fit, Furniro y Portfolio personal. Ver proyectos.](./assets/proyectos-animados.svg)](#proyectos)
 
 ## Proyectos
 
@@ -21,7 +52,7 @@ Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde u
 | [ValveDex](#ficha-valvedex) | v1.0 en curso | Next.js, TypeScript, 3D e identidad visual por universo y juego |
 | [PulseWatch](#ficha-pulsewatch) | Diseño y fase inicial | API, worker, incidencias y seguridad frente a SSRF |
 | [PartePro](#ficha-partepro) | Base frontend y validación | Vue 3, flujo de avisos y producto para técnicos a domicilio |
-| [Digital Fit](#ficha-digital-fit) | Beta 2.0 en cierre | Angular, Spring Boot, PostgreSQL, mapas y despliegue |
+| [Digital Fit](#ficha-digital-fit) | Desplegado, diseño final | Angular, Spring Boot, PostgreSQL, mapas y despliegue |
 | [Furniro](#ficha-furniro) | Proyecto final de bootcamp, presentado | React, NestJS, PostgreSQL, checkout y trabajo en equipo con CI/CD |
 | [Portfolio personal](https://manuelcasinos.es/) | Publicado | Astro, React, Three.js, terminal interactiva y CV |
 
@@ -140,11 +171,11 @@ Validar el problema con negocios reales y cerrar el recorrido del primer aviso: 
 
 ### 🏋️ [Digital Fit](https://github.com/Manuelklk03/Digital-Fit-2.0) · Entrenamiento y progreso
 
-Aplicación full stack para explorar sitios donde entrenar, guardarlos, organizar entrenamientos y seguir la constancia. Nació como mi proyecto final de DAW, está desplegada y ahora la estoy renovando como beta 2.0 con una dirección visual estoica: piedra, tinta, líneas de registro y verde apagado.
+Aplicación full stack para explorar sitios donde entrenar, guardarlos, organizar entrenamientos y seguir la constancia. Nació como mi proyecto final de DAW, está desplegada en su diseño final, con entrada negra y dorada e interior claro en beige y bronce.
 
 [![Animación estoica de Digital Fit: Explorar, Mis sitios y entrenar](./assets/digital-fit-estoico.gif)](https://github.com/Manuelklk03/Digital-Fit-2.0)
 
-[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Beta 2.0 en renovación](https://img.shields.io/badge/Beta_2.0_en_renovaci%C3%B3n-A9DE81?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Full stack](https://img.shields.io/badge/Full_stack-34495E?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Proyecto final DAW](https://img.shields.io/badge/Proyecto_final_DAW-34495E?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0)
+[![Ver código](https://img.shields.io/badge/Ver_c%C3%B3digo-34495E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Desplegado](https://img.shields.io/badge/Desplegado-A9DE81?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Full stack](https://img.shields.io/badge/Full_stack-34495E?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0) [![Proyecto final DAW](https://img.shields.io/badge/Proyecto_final_DAW-34495E?style=for-the-badge)](https://github.com/Manuelklk03/Digital-Fit-2.0)
 
 **Stack:** [Angular](https://angular.dev) · [TypeScript](https://www.typescriptlang.org/docs/) · [Leaflet](https://leafletjs.com/reference.html) · [Java](https://dev.java/learn/) · [Spring Boot](https://docs.spring.io/spring-boot/) · [PostgreSQL](https://www.postgresql.org/docs/) · [Docker](https://docs.docker.com) · [Maven](https://maven.apache.org/guides/)
 
@@ -166,7 +197,7 @@ Aplicación full stack para explorar sitios donde entrenar, guardarlos, organiza
 [![Último commit de Digital Fit](https://img.shields.io/github/last-commit/Manuelklk03/Digital-Fit-2.0?style=flat-square&label=%C3%9Altimo%20commit&color=A9DE81)](https://github.com/Manuelklk03/Digital-Fit-2.0/commits/) [![PR abiertas de Digital Fit](https://img.shields.io/github/issues-pr/Manuelklk03/Digital-Fit-2.0?style=flat-square&label=PR%20abiertas&color=A9DE81)](https://github.com/Manuelklk03/Digital-Fit-2.0/pulls)
 
 **Estado del proyecto**  
-Proyecto final de DAW desplegado y en renovación hacia una beta 2.0 enseñable y probable por usuarios reales.
+Proyecto final de DAW desplegado en su diseño final y listo para enseñar.
 
 **Cómo está construido**  
 Angular presenta Explorar, Mis sitios, entrenamientos y progreso; Leaflet resuelve la experiencia de mapa. Spring Boot aporta la API REST y PostgreSQL guarda los datos. El proyecto usa Docker, GitHub Actions y SonarQube Cloud, y el despliegue separa frontend, backend y base de datos.
@@ -266,7 +297,7 @@ Me formé en **Desarrollo de Aplicaciones Web** y completé el bootcamp Full Sta
 <details>
 <summary><strong>Mi formación y mi primer proyecto full stack</strong></summary>
 
-Digital Fit nació como mi proyecto final de DAW. Lo usé para conectar Angular con una API en Spring Boot y PostgreSQL, e incorporar mapas con Leaflet. Ahora es la base de una beta 2.0 con rediseño estoico, flujo Explorar → Mis sitios y revisión de backend y mapa.
+Digital Fit nació como mi proyecto final de DAW. Lo usé para conectar Angular con una API en Spring Boot y PostgreSQL, e incorporar mapas con Leaflet. Hoy está hosteado en su diseño final, con flujo Explorar → Mis sitios.
 
 [Ver el código de Digital Fit](https://github.com/Manuelklk03/Digital-Fit-2.0) · [Ver mi stack](#tecnologías)
 
@@ -336,7 +367,7 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 </details>
 
 <details>
-<summary><strong>Digital Fit</strong> · Beta 2.0 estoica: Explorar y Mis sitios</summary>
+<summary><strong>Digital Fit</strong> · Diseño final: Explorar y Mis sitios</summary>
 
 [Ir a arquitectura y estado](#ficha-digital-fit)
 
@@ -444,3 +475,5 @@ En mis repositorios intento cuidar también el proceso:
 [![Portfolio y CV](https://img.shields.io/badge/Portfolio_y_CV-00855D?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/)
 
 Si encaja un perfil full stack junior con Java y TypeScript, proyectos documentados y ganas de aprender en equipo, escríbeme por LinkedIn o correo. Valencia presencial o híbrido, remoto España, Europa o donde sea, si aceptan residentes en España, incorporación inmediata.
+
+<!-- Tarjetas superiores generadas con tools/build.py; editar los datos allí y ejecutar: python3 tools/build.py -->

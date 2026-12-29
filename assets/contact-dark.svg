@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Contacto: portfolio, LinkedIn y GitHub">
+<rect width="1200" height="180" rx="24" fill="#0b1110"/>
+
+<rect x="36" y="24" width="1128" height="132" rx="20" fill="#101816" stroke="#22332c"/>
+<text x="72" y="86" font-family="system-ui,sans-serif" font-size="30" font-weight="800" fill="#edf5f0">Primera oportunidad Full Stack Junior</text>
+<text x="74" y="126" font-family="system-ui,sans-serif" font-size="23" fill="#9db4a8">Portfolio y CV · LinkedIn · GitHub — manuelcasinos.es</text>
+</svg>

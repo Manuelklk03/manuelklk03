@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="ValveDex, enciclopedia interactiva de Valve, v1.0 en curso">
+<rect width="1200" height="280" rx="24" fill="#f7f8f7"/>
+
+<rect x="36" y="24" width="1128" height="232" rx="20" fill="#ffffff" stroke="#c96a1e" stroke-width="2"/>
+<text x="72" y="92" font-family="system-ui,sans-serif" font-size="42" font-weight="800" fill="#14201a">λ ValveDex</text>
+<text x="74" y="138" font-family="system-ui,sans-serif" font-size="25" fill="#5b6f64">Enciclopedia interactiva de Valve: cinco sagas, intro y mapa 3D,</text>
+<text x="74" y="174" font-family="system-ui,sans-serif" font-size="25" fill="#5b6f64">dossieres por juego e identidad propia por universo.</text>
+<text x="74" y="222" font-family="Consolas,Menlo,monospace" font-size="22" fill="#c96a1e">Next.js · React · TypeScript · Three.js · GSAP · v1.0 en curso</text>
+</svg>

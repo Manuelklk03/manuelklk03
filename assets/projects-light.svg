@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Proyectos: Digital Fit, Furniro, PulseWatch, PartePro, Cerrajería NOA y Portfolio">
+<rect width="1200" height="340" rx="24" fill="#f7f8f7"/>
+<rect x="36" y="24" width="1128" height="292" rx="20" fill="#ffffff" stroke="#d9e2dc"/>
+<text x="72" y="78" font-family="system-ui,sans-serif" font-size="24" font-weight="800" letter-spacing="3" fill="#0b7a45">PROYECTOS</text>
+<circle cx="80" cy="108" r="7" fill="#0b7a45"/>
+<text x="102" y="116" font-family="system-ui,sans-serif" font-size="25" font-weight="700" fill="#14201a">Digital Fit</text>
+<text x="102" y="146" font-family="system-ui,sans-serif" font-size="20" fill="#5b6f64">Angular + Spring Boot · mapa · desplegado</text>
+<circle cx="632" cy="108" r="7" fill="#0b7a45"/>
+<text x="654" y="116" font-family="system-ui,sans-serif" font-size="25" font-weight="700" fill="#14201a">Furniro</text>
+<text x="654" y="146" font-family="system-ui,sans-serif" font-size="20" fill="#5b6f64">React + NestJS · checkout · equipo · CI/CD</text>
+<circle cx="80" cy="174" r="7" fill="#64c8ef"/>
+<text x="102" y="182" font-family="system-ui,sans-serif" font-size="25" font-weight="700" fill="#14201a">PulseWatch</text>
+<text x="102" y="212" font-family="system-ui,sans-serif" font-size="20" fill="#5b6f64">FastAPI + React · incidencias · seguridad SSRF</text>
+<circle cx="632" cy="174" r="7" fill="#c6b3ff"/>
+<text x="654" y="182" font-family="system-ui,sans-serif" font-size="25" font-weight="700" fill="#14201a">PartePro</text>
+<text x="654" y="212" font-family="system-ui,sans-serif" font-size="20" fill="#5b6f64">Vue 3 · avisos y partes para técnicos</text>
+<circle cx="80" cy="240" r="7" fill="#c96a1e"/>
+<text x="102" y="248" font-family="system-ui,sans-serif" font-size="25" font-weight="700" fill="#14201a">Cerrajería NOA</text>
+<text x="102" y="278" font-family="system-ui,sans-serif" font-size="20" fill="#5b6f64">Web cliente real · Next.js · 3 idiomas</text>
+<circle cx="632" cy="240" r="7" fill="#0b7a45"/>
+<text x="654" y="248" font-family="system-ui,sans-serif" font-size="25" font-weight="700" fill="#14201a">Portfolio</text>
+<text x="654" y="278" font-family="system-ui,sans-serif" font-size="20" fill="#5b6f64">Astro + Three.js · terminal Matrix · CV</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Stack: Java, Spring Boot, Angular, React, Next.js, TypeScript, Docker y CI/CD">
+<rect width="1200" height="264" rx="24" fill="#f7f8f7"/>
+<rect x="36" y="24" width="1128" height="216" rx="20" fill="#ffffff" stroke="#d9e2dc"/>
+<text x="72" y="78" font-family="system-ui,sans-serif" font-size="24" font-weight="800" letter-spacing="3" fill="#0b7a45">STACK</text>
+<text x="72" y="122" font-family="system-ui,sans-serif" font-size="23" font-weight="700" fill="#14201a">Backend</text>
+<text x="250" y="122" font-family="system-ui,sans-serif" font-size="23" fill="#5b6f64">Java · Spring Boot · APIs REST · JPA · PostgreSQL</text>
+<text x="72" y="160" font-family="system-ui,sans-serif" font-size="23" font-weight="700" fill="#14201a">Frontend</text>
+<text x="250" y="160" font-family="system-ui,sans-serif" font-size="23" fill="#5b6f64">Angular · React · Next.js · TypeScript · Vue</text>
+<text x="72" y="198" font-family="system-ui,sans-serif" font-size="23" font-weight="700" fill="#14201a">Producto</text>
+<text x="250" y="198" font-family="system-ui,sans-serif" font-size="23" fill="#5b6f64">Identidad visual · UX · documentación · estado honesto</text>
+<text x="72" y="236" font-family="system-ui,sans-serif" font-size="23" font-weight="700" fill="#14201a">Entrega</text>
+<text x="250" y="236" font-family="system-ui,sans-serif" font-size="23" fill="#5b6f64">Git/GitHub · Docker · CI/CD · DevOps · automatización con IA</text>
+</svg>
