@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" width="560" height="150" role="img" aria-label="λ ValveDex: Cinco sagas · intro y mapa 3D · v1.0 en curso. Next.js · TypeScript · Three.js">
+<style>.shine{animation:sweep 5s linear infinite}.pulse{animation:pulse 1.8s ease-in-out infinite alternate}@keyframes sweep{from{transform:translateX(-220px) skewX(-18deg)}to{transform:translateX(760px) skewX(-18deg)}}@keyframes pulse{from{opacity:.35}to{opacity:1}}@media (prefers-reduced-motion:reduce){.shine{display:none}.pulse{animation:none}}</style>
+<defs><clipPath id="f"><rect x="1" y="1" width="558" height="148" rx="16"/></clipPath></defs>
+<g clip-path="url(#f)"><rect width="560" height="150" fill="#ffffff"/><rect class="shine" y="0" width="120" height="150" fill="#ffffff" opacity=".07"/></g>
+<rect x="1" y="1" width="558" height="148" rx="16" fill="none" stroke="#f7aa61" stroke-width="2"/>
+<rect x="24" y="26" width="5" height="98" rx="2.5" fill="#f7aa61"/>
+<circle class="pulse" cx="520" cy="34" r="6" fill="#f7aa61"/>
+<text x="48" y="62" font-family="system-ui,sans-serif" font-size="30" font-weight="800" fill="#14201a">λ ValveDex</text>
+<text x="48" y="96" font-family="system-ui,sans-serif" font-size="18" fill="#5b6f64">Cinco sagas · intro y mapa 3D · v1.0 en curso</text>
+<text x="48" y="126" font-family="Consolas,Menlo,monospace" font-size="16" fill="#f7aa61">Next.js · TypeScript · Three.js</text>
+</svg>

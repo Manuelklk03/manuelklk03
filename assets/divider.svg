@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 18" width="680" height="18" role="img" aria-hidden="true">
+<style>.scan{animation:sweep 4.5s linear infinite}@keyframes sweep{from{transform:translateX(-160px)}to{transform:translateX(700px)}}@media (prefers-reduced-motion:reduce){.scan{display:none}}</style>
+<defs><linearGradient id="s"><stop stop-color="#69f4bd" stop-opacity="0"/><stop offset=".5" stop-color="#69f4bd"/><stop offset="1" stop-color="#69f4bd" stop-opacity="0"/></linearGradient></defs>
+<rect y="8" width="680" height="2" fill="#265749"/><rect class="scan" y="7" width="160" height="4" rx="2" fill="url(#s)"/>
+<circle cx="340" cy="9" r="4" fill="#79ffbe"/>
+</svg>

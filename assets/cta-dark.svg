@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" width="680" height="110" role="img" aria-label="Primera oportunidad Full Stack Junior. Portfolio y CV en manuelcasinos.es">
+<style>.cursor{animation:pulse 1.2s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.2}to{opacity:1}}@media (prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<rect x="1" y="1" width="678" height="108" rx="16" fill="#101816" stroke="#39876f" stroke-width="2"/>
+<text x="36" y="52" font-family="Consolas,Menlo,monospace" font-size="24" font-weight="700" fill="#edf5f0">&gt; primera_oportunidad --full-stack-junior</text>
+<text x="36" y="86" font-family="system-ui,sans-serif" font-size="18" fill="#9db4a8">Valencia presencial/híbrido · remoto donde acepten residentes en España</text>
+<rect class="cursor" x="612" y="34" width="12" height="24" fill="#79ffbe"/>
+</svg>
