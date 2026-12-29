@@ -1,18 +1,14 @@
-<h1><a href="#sobre-mí"><img src="./assets/cabecera-perfil-v2.svg" alt="Manuel Casinos Pérez · Ir a Sobre mí" width="880" height="220" /></a></h1>
+<h1 align="center"><a href="#sobre-mí"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cabecera-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cabecera-light.svg"><img src="./assets/cabecera-dark.svg" alt="Manuel Casinos Pérez · Ir a Sobre mí" width="880" /></picture></a></h1>
 
-**Desarrollador web full stack · Valencia**
+Titulado en DAW y con el bootcamp Full Stack de The Bridge completado en diciembre de 2026. Me gusta construir aplicaciones que se puedan explorar y usar de verdad —una enciclopedia interactiva de videojuegos, una app de entrenamiento con mapa, una web para un cliente real— cuidando la interfaz y también la arquitectura, los datos, la seguridad, los tests y el despliegue que hay detrás.
 
-Soy Manuel, Desarrollador Full Stack Junior titulado en DAW y con el bootcamp Full Stack de The Bridge completado en diciembre de 2026. Trabajo con Java y TypeScript, DevOps y automatización con IA, y busco mi primera oportunidad: Valencia presencial o híbrido, remoto España, Europa o donde sea, si aceptan residentes en España.
-
-Me gusta construir aplicaciones que se puedan explorar y usar de verdad: desde una enciclopedia interactiva de videojuegos hasta una app de entrenamiento con mapa o una web para un cliente real. Cuido la interfaz, pero también la arquitectura, los datos, la seguridad, los tests y el despliegue que hay detrás.
-
-| Base | Lo que estoy construyendo | Objetivo |
+| Formación | Ahora | Busco |
 | --- | --- | --- |
-| DAW (2024-2026)<br>Bootcamp Full Stack de The Bridge (dic 2026) | Productos con identidad propia, documentación y estado honesto | Primera oportunidad junior: Valencia presencial/híbrido, remoto donde sea |
+| DAW (2024-2026) · The Bridge (dic 2026) | Productos con identidad propia y estado honesto | Primera oportunidad junior: Valencia presencial/híbrido o remoto donde acepten residentes en España |
 
 [![Sobre mí](https://img.shields.io/badge/Sobre_m%C3%AD-00855D?style=for-the-badge)](#sobre-mí) [![Ver proyectos](https://img.shields.io/badge/Ver_proyectos-00855D?style=for-the-badge)](#proyectos) [![Ahora](https://img.shields.io/badge/Ahora-00855D?style=for-the-badge)](#qué-estoy-haciendo-ahora) [![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-34495E?style=for-the-badge)](#tecnologías) [![Cómo trabajo](https://img.shields.io/badge/C%C3%B3mo_trabajo-34495E?style=for-the-badge)](#cómo-trabajo) [![Contacto](https://img.shields.io/badge/Contacto-34495E?style=for-the-badge)](#contacto)
 
-[![Proyectos destacados: ValveDex, PulseWatch, PartePro, Digital Fit, Furniro y Portfolio personal. Ver proyectos.](./assets/proyectos-animados.svg)](#proyectos)
+<p align="center"><a href="#proyectos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/slider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/slider-light.svg"><img src="./assets/slider-dark.svg" alt="Proyectos destacados: ValveDex, PulseWatch, PartePro, Digital Fit, Furniro y Portfolio personal. Ver proyectos." width="880" /></picture></a></p>
 
 
 ## Proyectos
@@ -341,7 +337,7 @@ Cada desplegable muestra el foco del proyecto y dónde seguirlo. Las insignias c
 
 [Ir a arquitectura y estado](#ficha-digital-fit)
 
-**En qué estoy trabajando.** Cerrar una beta enseñable con Explorar → Mis sitios primero, prototipo navegable antes de refactorizar y revisión de backend/mapa sin rehacer el proyecto desde cero.
+**En qué estoy trabajando.** Ya está hosteado en su diseño final; el foco ahora es pulir la experiencia de Explorar → Mis sitios y corregir detalles de navegación antes de enseñarlo más.
 
 [![Último commit de Digital Fit](https://img.shields.io/github/last-commit/Manuelklk03/Digital-Fit-2.0?style=flat-square&logo=github&label=%C3%9Altimo%20commit&color=00855D)](https://github.com/Manuelklk03/Digital-Fit-2.0/commits/) [![Pull requests abiertas de Digital Fit](https://img.shields.io/github/issues-pr/Manuelklk03/Digital-Fit-2.0?style=flat-square&label=PR%20abiertas&color=34495E)](https://github.com/Manuelklk03/Digital-Fit-2.0/pulls)
 
@@ -441,8 +437,8 @@ En mis repositorios intento cuidar también el proceso:
 ## Contacto
 
 
+[![Portfolio y CV](https://img.shields.io/badge/Portfolio_y_CV-00855D?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-casinos-perez-valencia-desarrollador-full-stack-junior-java-typescript-react-angular-remoto/)
 [![Gmail: manuelcp420@gmail.com](https://img.shields.io/badge/Gmail-manuelcp420%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manuelcp420@gmail.com)
-[![Portfolio y CV](https://img.shields.io/badge/Portfolio_y_CV-00855D?style=for-the-badge&logo=astro&logoColor=white)](https://manuelcasinos.es/)
 
 Si encaja un perfil full stack junior con Java y TypeScript, proyectos documentados y ganas de aprender en equipo, escríbeme por LinkedIn o correo. Valencia presencial o híbrido, remoto España, Europa o donde sea, si aceptan residentes en España, incorporación inmediata.

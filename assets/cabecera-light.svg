@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-labelledby="title">
+<title id="title">Manuel Casinos Pérez — Desarrollador Full Stack Junior en Valencia</title>
+<style>
+.scan{animation:sweep 6s cubic-bezier(.22,1,.36,1) infinite}
+.cursor{animation:blink 1.4s steps(1) infinite}
+@keyframes sweep{0%{transform:translateX(-240px)}55%,100%{transform:translateX(940px)}}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.scan{display:none}.cursor{animation:none}}
+</style>
+<defs>
+<linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#f4f8f5"/><stop offset="1" stop-color="#e9f1ec"/></linearGradient>
+<linearGradient id="shine"><stop stop-color="#69f4bd" stop-opacity="0"/><stop offset=".5" stop-color="#69f4bd" stop-opacity=".16"/><stop offset="1" stop-color="#69f4bd" stop-opacity="0"/></linearGradient>
+<clipPath id="frame"><rect x="1" y="1" width="878" height="218" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="880" height="220" fill="url(#panel)"/>
+<circle cx="790" cy="-40" r="170" fill="#2fbf71" opacity=".08"/>
+<circle cx="790" cy="-40" r="110" fill="#2fbf71" opacity=".07"/>
+<rect class="scan" width="240" height="220" fill="url(#shine)"/>
+<rect y="216" width="880" height="4" fill="#2fbf71"/>
+</g>
+<rect x="1" y="1" width="878" height="218" rx="20" fill="none" stroke="#b9d2c4" stroke-width="1.5"/>
+<text x="48" y="58" font-family="Consolas,Menlo,monospace" font-size="15" letter-spacing="4" fill="#0b7a45">FULL STACK · VALENCIA · REMOTO</text>
+<text x="46" y="118" font-family="system-ui,sans-serif" font-size="52" font-weight="800" letter-spacing="-1" fill="#12211a">Manuel Casinos Pérez</text>
+<text x="48" y="156" font-family="system-ui,sans-serif" font-size="21" fill="#43594d">Construyo aplicaciones completas: interfaz, APIs, datos y despliegue.</text>
+<text x="48" y="192" font-family="Consolas,Menlo,monospace" font-size="16" fill="#0b7a45">Java · Spring Boot · Angular · React · Next.js · TypeScript</text>
+<rect class="cursor" x="610" y="178" width="10" height="18" fill="#0b7a45"/>
+<text x="742" y="196" font-family="Consolas,Menlo,monospace" font-size="64" font-weight="700" fill="#f2994a">λ</text>
+</svg>
